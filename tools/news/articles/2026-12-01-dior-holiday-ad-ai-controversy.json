@@ -1,0 +1,88 @@
+{
+ "date": "2026-12-01",
+ "slug": "dior-holiday-ad-ai-controversy",
+ "title": "Dior's 'hand-drawn' holiday film faces AI questions: what brands should learn",
+ "headline_html": "Dior's 'hand-drawn' holiday film faces <span class=\"accent\">AI questions</span>",
+ "seo_title": "Dior Holiday Ad AI Controversy: What Happened",
+ "description": "Dior's hand-drawn holiday film Night in Color drew AI accusations, and its makers admit automated in-between frames. What happened and what brands can learn.",
+ "dek": "Dior sold its animated holiday film, Christian Dior's Night in Color, as a return to hand-drawn craft. Viewers spotted extra fingers and warped lettering and accused it of using AI. The makers deny using generative AI for the artwork but admit an automated tool drew some in-between frames, and the row has become the ad industry's big AI story of the season.",
+ "card": {
+  "headline": "Dior's 'hand-drawn' holiday film faces *AI questions*",
+  "points": [
+   "Viewers spotted extra fingers and warped lettering in the film",
+   "Makers deny generative AI, admit automated in-between frames",
+   "The anger is about how it was sold, not only the tool"
+  ],
+  "source": "Adweek / WWD / Campaign / Cartoon Brew / Fast Company"
+ },
+ "tldr": [
+  "Dior's animated holiday film, Christian Dior's Night in Color, came out in early November and was promoted as hand-drawn.",
+  "Viewers paused it and pointed to a hand with six fingers, warped lettering and other glitches they link to AI.",
+  "Director Sylvain Chomet denies generative AI made the artwork; the producer says an automated interpolation system drew some in-between frames.",
+  "No tool has been named, and critics say the answer leaves the main question open.",
+  "Adweek, Campaign, WWD and Fast Company all covered the row, alongside wider backlash against AI-made holiday ads."
+ ],
+ "sections": [
+  {
+   "heading": "What happened",
+   "paragraphs": [
+    "In early November Dior released Christian Dior's Night in Color, a six-minute animated holiday film directed by Sylvain Chomet, the French animator behind The Triplets of Belleville. Set in the Dior house in 1949, it was promoted as a nostalgic return to hand-drawn animation.",
+    "Within days, viewers began pausing the film and sharing frames that looked wrong to them: a hand with six fingers, lettering that bends and changes, and details that shift between frames. Many called it AI, and the debate spread from social media to the ad and fashion trade press."
+   ]
+  },
+  {
+   "heading": "The key details",
+   "list": [
+    "<strong>The film:</strong> about six minutes long, directed by Sylvain Chomet, released in early November for Dior's holiday season.",
+    "<strong>The claim:</strong> it was presented as hand-drawn; Dior's creative director told WWD it was drawn by hand.",
+    "<strong>The accusations:</strong> extra fingers, warped lettering and other glitches that viewers link to AI-made frames.",
+    "<strong>The makers' answer:</strong> the director denies that generative AI created the artwork. The producer told Variety the film took seven months and around 20 artists, and that an automated interpolation system made some in-between frames, calling it a very small part of the process.",
+    "<strong>What is still unclear:</strong> no tool has been named. Interpolation software ranges from simple frame blending to AI that draws new frames, so critics say the answer does not settle the question.",
+    "<strong>Dior's position:</strong> reports differ on whether Dior itself has addressed the claims beyond repeating that the film is hand-drawn."
+   ]
+  },
+  {
+   "heading": "The background",
+   "paragraphs": [
+    "This holiday season, many brands leaned into human craft. Adweek described hand-made holiday ads as a quiet answer to AI anxiety, and Prada's hand-drawn festive animation was widely praised next to Dior's. Fully AI-made holiday ads from other brands have drawn criticism for the past two years.",
+    "Several commentators made the same point: the backlash is less about whether a tool was used and more about the gap between how the film was sold and how it was made. Audiences now check frames closely, and a 'hand-drawn' label invites that."
+   ]
+  },
+  {
+   "heading": "What it means for brands",
+   "label": "Papad Pixels view",
+   "paragraphs": [
+    "The lesson is about honesty, not about avoiding AI. Most productions now use some automated help, and that is fine. The trouble starts when a campaign's story, like 'every frame drawn by hand', is not quite true. Viewers will look for the seams, and a few frames can turn a premium film into a debate about trust.",
+    "If AI is part of how an ad is made, decide up front how you will talk about it, and check every frame for hands, text and logos before it goes out. As an AI video production studio, that final human check is part of how we make <a href=\"/ai-video-ads\">AI video ads</a> for brands."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Did Dior use AI in its holiday ad?",
+   "a": "The director denies that generative AI made the artwork, but the producer admits an automated interpolation system created some in-between frames. The tool has not been named, so the question is still debated."
+  },
+  {
+   "q": "What is the Dior holiday film called?",
+   "a": "It is Christian Dior's Night in Color, a six-minute animated film directed by Sylvain Chomet and released in early November 2026."
+  },
+  {
+   "q": "Why are people accusing the Dior ad of being AI?",
+   "a": "Viewers pointed to a hand with six fingers, warped lettering and other glitches that are common in AI-made frames, in a film that was promoted as hand-drawn."
+  },
+  {
+   "q": "What is automated interpolation in animation?",
+   "a": "It is software that creates the in-between frames between key drawings to smooth movement. Some tools simply blend frames, while newer ones use AI to draw new frames."
+  }
+ ],
+ "sources": [
+  {"name": "Adweek: Human-crafted holiday ads are an unspoken nod to AI anxiety", "url": "https://www.adweek.com/creativity/human-crafted-holiday-ads-are-an-unspoken-nod-to-ai-anxiety/"},
+  {"name": "Adweek: The AI-or-not debate is advertising's most pointless argument", "url": "https://www.adweek.com/brand-marketing/the-ai-or-not-debate-is-advertisings-most-pointless-argument/"},
+  {"name": "Campaign: Dior's holiday film sparks debate on alleged AI use over hand-drawn claims", "url": "https://www.campaignlive.com/article/diors-holiday-film-sparks-debate-alleged-ai-use-hand-drawn-claims/1974984"},
+  {"name": "WWD: Dior's holiday AI controversy raises questions about handmade art", "url": "https://wwd.com/pop-culture/culture-news/dior-holiday-ai-controversy-handmade-animation-1239405212/"},
+  {"name": "Cartoon Brew: Chomet denies AI use in Dior ad, cites automated interpolation", "url": "https://www.cartoonbrew.com/artificial-intelligence/sylvain-chomet-dior-ad-automated-interpolation-269167.html"},
+  {"name": "Fast Company: Dior's holiday ad is triggering yet another AI debate", "url": "https://www.fastcompany.com/91636722/dior-holiday-ad-is-triggering-yet-another-ai-debate"},
+  {"name": "The Business of Fashion: Why Dior's holiday ad sparked debate", "url": "https://www.businessoffashion.com/articles/marketing-pr/why-diors-holiday-ad-sparked-debate/"}
+ ],
+ "tags": ["Dior", "AI advertising", "Holiday ads", "AI transparency", "Animation"]
+}
