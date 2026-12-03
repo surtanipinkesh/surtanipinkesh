@@ -1,0 +1,86 @@
+{
+ "date": "2026-12-03",
+ "slug": "cyber-monday-ai-shopping-traffic-adobe",
+ "title": "Cyber Monday 2026: shoppers from AI assistants converted 72% better",
+ "headline_html": "Cyber Monday shoppers from AI assistants converted <span class=\"accent\">72% better</span>",
+ "seo_title": "Cyber Monday 2026 AI Shopping Traffic: Adobe Data",
+ "description": "Adobe says AI traffic to US retail sites rose 91% on Cyber Monday 2026 and converted 72% better than other visits. What the numbers mean for brands.",
+ "dek": "Adobe's final Cyber Monday 2026 numbers show a record $15.6 billion spent online in the US. Visits that came from AI assistants such as chatbots rose 91% on last year, and those shoppers converted 72% better and spent more per visit than everyone else.",
+ "card": {
+  "headline": "Cyber Monday: AI shoppers converted *72% better*",
+  "points": [
+   "AI-referred traffic to US retail sites up 91% on last year",
+   "Those visits made 103% more revenue per visit than other traffic",
+   "Record $15.6 billion spent online, up 9.5%"
+  ],
+  "source": "Adobe Analytics / NetNewsLedger / The Inference"
+ },
+ "tldr": [
+  "US shoppers spent a record $15.6 billion online on Cyber Monday 2026, up 9.5%, according to Adobe Analytics.",
+  "Clicks to retail sites from AI sources, such as chatbots and AI search, rose 91% year on year.",
+  "Those AI-referred visitors converted 72% better than other visitors, up from a 17% edge a year earlier.",
+  "They also brought 103% more revenue per visit than non-AI traffic.",
+  "AI is still a small share of all traffic: Adobe gives growth rates, not the share of sales."
+ ],
+ "sections": [
+  {
+   "heading": "What happened",
+   "paragraphs": [
+    "Adobe published its final Cyber Monday 2026 figures on 2 December. US shoppers spent $15.6 billion online that day, the biggest online shopping day on record and above Adobe's own forecast of $15.1 billion. Across the five days from Thanksgiving to Cyber Monday, online sales reached $48.6 billion.",
+    "The standout number is about AI. Visits to US retail sites that came from AI sources, meaning a shopper clicked a link from a chatbot or AI search answer, rose 91% on last year. Those shoppers were also far more likely to buy than people arriving any other way."
+   ]
+  },
+  {
+   "heading": "The key details",
+   "list": [
+    "<strong>Total spend:</strong> $15.6 billion online in the US on Cyber Monday, up 9.5% year on year.",
+    "<strong>AI traffic growth:</strong> visits from AI sources up 91% on last year, close to Adobe's 88% forecast.",
+    "<strong>Conversion:</strong> AI-referred visitors converted 72% better than other traffic, against a 17% edge last year.",
+    "<strong>Value:</strong> AI-referred visits brought 103% more revenue per visit than non-AI visits.",
+    "<strong>Cyber Week:</strong> $48.6 billion spent online from Thanksgiving to Cyber Monday, up 9.9%.",
+    "<strong>What it does not say:</strong> the 91% is growth, not a share. Adobe does not say what share of total traffic or sales came from AI, and AI is still a small slice starting from a low base."
+   ]
+  },
+  {
+   "heading": "The background",
+   "paragraphs": [
+    "Over the past year, shopping inside AI assistants has grown fast. People now ask a chatbot to compare products, find deals or suggest gifts, then click through to a store to buy. Ads have started to appear inside some of these assistants too.",
+    "Adobe tracks this through its analytics on retail websites, so the data shows the clicks that reach stores, not what happens inside the chat. A shopper who clicks through from an AI answer has usually done their research already, which helps explain the higher conversion."
+   ]
+  },
+  {
+   "heading": "What it means for brands",
+   "label": "Papad Pixels view",
+   "paragraphs": [
+    "AI assistants are becoming a front door to your store, and the people who come through it are ready to buy. That puts more weight on what they see when they land: clear product pages, strong images and short videos that answer the last question before checkout.",
+    "It also means your product needs to be easy for an AI to describe and recommend, with clear names, details and visuals across your site and social channels. As an AI video production studio, we make <a href=\"/ai-video-ads\">AI video ads</a> and product videos that help close that last step."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How much did people spend online on Cyber Monday 2026?",
+   "a": "Adobe Analytics says US shoppers spent a record $15.6 billion online on Cyber Monday 2026, up 9.5% on last year."
+  },
+  {
+   "q": "How much did AI shopping traffic grow on Cyber Monday 2026?",
+   "a": "Visits to US retail sites from AI sources such as chatbots rose 91% year on year, according to Adobe."
+  },
+  {
+   "q": "Do shoppers from AI assistants buy more?",
+   "a": "On Cyber Monday they converted 72% better than other visitors and brought 103% more revenue per visit, according to Adobe."
+  },
+  {
+   "q": "What share of sales came from AI?",
+   "a": "Adobe did not say. Its figures are growth rates and comparisons, and AI traffic is still a small part of all retail traffic."
+  }
+ ],
+ "sources": [
+  {"name": "Adobe: U.S. Cyber Monday hits record $15.6 billion online with AI traffic to retail sites up 91%", "url": "https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record"},
+  {"name": "NetNewsLedger: U.S. Cyber Monday online sales hit US$15.6 billion, Adobe estimates", "url": "https://www.netnewsledger.com/2026/12/02/u-s-cyber-monday-online-sales-hit-us15-6-billion-adobe-estimates/"},
+  {"name": "The Inference: AI-referred Cyber Monday shoppers converted 72% better", "url": "https://theinference.org/article/adobe-reports-ai-referred-cyber-monday-shoppers-converted-72-better"},
+  {"name": "Digital Commerce 360: Adobe online holiday spending data", "url": "https://www.digitalcommerce360.com/2026/11/25/adobe-online-holiday-spending-data/"},
+  {"name": "MarketScale: AI shopping traffic to US retail sites set to jump 88% on Cyber Monday", "url": "https://www.marketscale.com/industries/retail/ai-shopping-traffic-to-us-retail-sites-set-to-jump-88-on-cyber-monday"}
+ ],
+ "tags": ["Cyber Monday", "AI shopping", "Adobe", "AI search", "Ecommerce"]
+}
