@@ -1,0 +1,88 @@
+{
+ "date": "2026-12-04",
+ "slug": "instagram-unlabeled-ai-content-reach",
+ "title": "Instagram will stop recommending realistic AI posts that have no AI label",
+ "headline_html": "Instagram cuts reach for realistic AI posts <span class=\"accent\">without a label</span>",
+ "seo_title": "Instagram AI Label Rule: Unlabeled AI Loses Reach",
+ "description": "Instagram now keeps unlabeled realistic AI photos and videos out of recommendations, and repeat offenders lose reach. What changed and what brands should do.",
+ "dek": "Instagram announced on 2 December that realistic AI images, videos and audio posted without an AI label will no longer be recommended beyond a creator's followers. Accounts that keep doing it can lose recommendations altogether. Labelled AI content is not penalised.",
+ "card": {
+  "headline": "Instagram cuts reach for AI posts *without a label*",
+  "points": [
+   "Unlabeled realistic AI posts won't be recommended to non-followers",
+   "Repeat offenders can lose recommendations across their profile",
+   "Labelled AI content keeps its reach; cartoons don't need a label"
+  ],
+  "source": "TechCrunch / Engadget / MacRumors / Instagram"
+ },
+ "tldr": [
+  "Instagram announced the change on 2 December 2026.",
+  "Realistic AI photos, videos and audio that could pass as real need an AI label.",
+  "Unlabeled posts stay up but are kept out of recommendations, so only followers see them.",
+  "Accounts that repeatedly post unlabeled realistic AI can lose recommendation eligibility.",
+  "Instagram says the label itself does not reduce reach, and clearly stylised content such as cartoons is exempt."
+ ],
+ "sections": [
+  {
+   "heading": "What happened",
+   "paragraphs": [
+    "Instagram has started enforcing its AI labelling rule with a real penalty. From now on, realistic AI-generated photos, videos and audio that are posted without an AI label will not be shown in recommendations, such as Explore, Reels suggestions and feeds of people who do not follow the account.",
+    "The posts are not removed. They can still be seen by existing followers, and creators get a notice when a post is held back. Profiles that keep posting unlabeled realistic AI content can lose recommendations across their whole account."
+   ]
+  },
+  {
+   "heading": "The key details",
+   "list": [
+    "<strong>What needs a label:</strong> realistic AI images, video and audio that viewers could mistake for a real recording.",
+    "<strong>What does not:</strong> clearly stylised content such as cartoons or animation, and posts with only minor AI edits.",
+    "<strong>The penalty:</strong> unlabeled posts are not recommended to people outside the creator's followers.",
+    "<strong>Repeat offenders:</strong> profiles that keep skipping the label can become ineligible for recommendations.",
+    "<strong>How to fix it:</strong> add the AI label to the post or ask for a review.",
+    "<strong>Labelled AI is safe:</strong> Instagram says the label is informational and does not cut reach on its own.",
+    "<strong>How Meta finds it:</strong> creator disclosure plus C2PA and IPTC metadata that many AI tools add to files. Meta admits detection is not perfect."
+   ]
+  },
+  {
+   "heading": "The background",
+   "paragraphs": [
+    "Instagram has asked for AI labels for some time, but until now there was little cost to skipping them. In October, Instagram's head said the platform does not limit AI content just for being AI. The new rule keeps that position: the penalty is for the missing label, not for using AI.",
+    "In August, Instagram also started limiting the reach of unlabeled profiles built around an AI-generated person. The new change goes further by covering individual posts from any account."
+   ]
+  },
+  {
+   "heading": "What it means for brands",
+   "label": "Papad Pixels view",
+   "paragraphs": [
+    "If your brand posts realistic AI product shots, AI ads or AI presenters on Instagram, label them. A labelled post keeps its full reach, while an unlabeled one can lose the non-follower audience that most growth comes from, and repeated misses can hurt the whole account.",
+    "Being open also protects trust, as recent holiday ad rows have shown. As an AI video production studio, we label realistic <a href=\"/ai-video-ads\">AI video ads</a> before they go live, and we recommend every brand builds the label into its posting checklist."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "When did Instagram start limiting unlabeled AI content?",
+   "a": "Instagram announced the change on 2 December 2026."
+  },
+  {
+   "q": "Does labelling a post as AI reduce its reach on Instagram?",
+   "a": "No. Instagram says the AI label is informational and does not reduce distribution; only unlabeled realistic AI posts lose recommendations."
+  },
+  {
+   "q": "Do cartoons or animated AI posts need a label?",
+   "a": "No. Clearly stylised content such as cartoons or animation, and posts with only minor AI edits, do not need an AI label."
+  },
+  {
+   "q": "What happens if an account keeps posting unlabeled AI content?",
+   "a": "Profiles that repeatedly post unlabeled realistic AI content can lose eligibility for recommendations across the account."
+  }
+ ],
+ "sources": [
+  {"name": "TechCrunch: Instagram cracks down on undisclosed realistic AI-generated content", "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/"},
+  {"name": "Engadget: Meta will start penalizing accounts that don't label realistic AI content", "url": "https://engadget.com/2333080/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content"},
+  {"name": "MacRumors: Instagram cracking down on unlabeled realistic AI content", "url": "https://www.macrumors.com/2026/12/02/instagram-cracking-down-ai-content-labeling/"},
+  {"name": "Deadline: Instagram tightens restrictions on AI-generated video, images and audio", "url": "https://deadline.com/2026/12/instagram-ai-restrictions-creator-video-images-audio-1237238701"},
+  {"name": "Net Influencer: Instagram bars unlabeled realistic AI content from recommendations", "url": "https://www.netinfluencer.com/instagram-bars-unlabeled-realistic-ai-content-from-recommendations/"},
+  {"name": "Android Headlines: Instagram AI profile labels (August 2026)", "url": "https://www.androidheadlines.com/2026/08/instagram-demotes-ai-influencers-label-penalty.html"}
+ ],
+ "tags": ["Instagram", "AI labels", "Meta", "AI content", "Social media"]
+}
