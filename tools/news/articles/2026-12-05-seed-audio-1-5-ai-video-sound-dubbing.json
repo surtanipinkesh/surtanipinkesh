@@ -1,0 +1,88 @@
+{
+ "date": "2026-12-05",
+ "slug": "seed-audio-1-5-ai-video-sound-dubbing",
+ "title": "ByteDance Seed Audio 1.5 adds sound to silent video and dubs it into 30+ languages",
+ "headline_html": "ByteDance Seed Audio 1.5 gives silent video <span class=\"accent\">sound and 30+ languages</span>",
+ "seo_title": "Seed Audio 1.5: AI Video Sound and Dubbing Explained",
+ "description": "ByteDance's Seed Audio 1.5 adds dialogue, sound effects and music to silent video, up to six minutes at a time, and dubs into 30+ languages. What it means for ads.",
+ "dek": "ByteDance has released Seed Audio 1.5, an AI model that watches a video and creates matching dialogue, sound effects, ambience and music for up to six minutes in one go. It can also dub a video into more than 30 languages and hands back each sound on its own track for editing.",
+ "card": {
+  "headline": "Seed Audio 1.5: silent video gets *sound and 30+ languages*",
+  "points": [
+   "Adds dialogue, sound effects, ambience and music to silent video",
+   "Up to 6 minutes per generation, with each sound on its own track",
+   "Dubs video into 30+ languages; in CapCut and Dreamina"
+  ],
+  "source": "ByteDance Seed / MindStudio / XiaoHu.AI"
+ },
+ "tldr": [
+  "ByteDance released Seed Audio 1.5 on 30 November 2026.",
+  "It watches a video and generates matching dialogue, sound effects, ambience and music.",
+  "One generation can now run up to six minutes, up from two minutes in version 1.0.",
+  "Voices, effects and ambience come out as separate tracks that editors can mix.",
+  "It can dub video into more than 30 languages, fitting the new lines to the original pauses."
+ ],
+ "sections": [
+  {
+   "heading": "What happened",
+   "paragraphs": [
+    "ByteDance's Seed team, the group behind the Seedance video models, released Seed Audio 1.5 on 30 November. It is built for professional audio work: you give it a video, and it creates the sound to go with it, from spoken lines and footsteps to background noise and music.",
+    "The second big feature is dubbing. Seed Audio 1.5 can translate the speech in a video into more than 30 languages and adjust the new lines so they fit the timing and pauses of the original. It is rolling out in ByteDance's own creative apps, CapCut and Dreamina, and through API platforms such as fal."
+   ]
+  },
+  {
+   "heading": "The key details",
+   "list": [
+    "<strong>Video to sound:</strong> creates dialogue, sound effects, ambience and music that match what happens on screen.",
+    "<strong>Length:</strong> up to six minutes in one generation, three times longer than version 1.0.",
+    "<strong>Separate tracks:</strong> voices, effects and ambience come out on their own tracks, and can be split further by character or sound type.",
+    "<strong>Timing control:</strong> timestamps can place music, effects and ambience at exact moments, not just dialogue.",
+    "<strong>References:</strong> a request can include video references and up to six audio clips to guide the result.",
+    "<strong>Dubbing:</strong> 30+ languages, with translated lines fitted to the original speaking gaps.",
+    "<strong>Where to use it:</strong> CapCut and Dreamina (availability is still rolling out) and API platforms such as fal. Official pricing has not been confirmed; reported prices differ."
+   ]
+  },
+  {
+   "heading": "The background",
+   "paragraphs": [
+    "Many AI video models now make sound in the same pass as the picture, but the audio is often baked in and hard to change. Seed Audio 1.5 works the other way round: it adds sound to video that already exists, and keeps each part separate, which is closer to how editors and sound designers actually work.",
+    "Early testing is mixed. A hands-on review from MindStudio found the sound generation mostly works, but the dubbing does not change lip movement, so it is an audio swap rather than full lip-synced dubbing. That matters for close-ups of people speaking."
+   ]
+  },
+  {
+   "heading": "What it means for brands",
+   "label": "Papad Pixels view",
+   "paragraphs": [
+    "Two things stand out for advertising. First, one ad can now be dubbed into many languages quickly, which makes testing new markets far cheaper. Second, separate tracks mean the music, voice and effects can be adjusted for each platform without starting over.",
+    "Lip sync is still the weak spot, so ads built on product shots, voiceover or wide scenes will dub best. As an AI video production studio, we will test Seed Audio 1.5 for sound design and language versions of <a href=\"/ai-video-ads\">AI video ads</a>, with a human check on every line before anything goes live."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "When was Seed Audio 1.5 released?",
+   "a": "ByteDance released Seed Audio 1.5 on 30 November 2026."
+  },
+  {
+   "q": "How many languages can Seed Audio 1.5 dub into?",
+   "a": "ByteDance says it supports video dubbing in more than 30 languages."
+  },
+  {
+   "q": "Does Seed Audio 1.5 lip-sync the dubbed video?",
+   "a": "No. A hands-on review found it replaces the audio but does not change mouth movements, so it works best where speakers are not in close-up."
+  },
+  {
+   "q": "Where can I use Seed Audio 1.5?",
+   "a": "It is rolling out in CapCut and Dreamina and is available through API platforms such as fal. Official pricing has not been confirmed."
+  }
+ ],
+ "sources": [
+  {"name": "ByteDance Seed: Introducing Seed Audio 1.5", "url": "https://seed.bytedance.com/en/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production"},
+  {"name": "MindStudio: Seed Audio 1.5 tested", "url": "https://www.mindstudio.ai/blog/seed-audio-1-5-review"},
+  {"name": "XiaoHu.AI: ByteDance releases Seed Audio 1.5", "url": "https://xiaohu.ai/en/article/seed-audio-1-5/"},
+  {"name": "Archyde: ByteDance launches Seed Audio 1.5 with video references and separate tracks", "url": "https://www.archyde.com/bytedance-launches-seed-audio-1-5-with-video-references-and-separate-audio-tracks/"},
+  {"name": "fal: Seed Audio 1.5", "url": "https://fal.ai/seed-audio-1.5"},
+  {"name": "Sandbase: Seed Audio 1.5, what is official", "url": "https://blog.sandbase.ai/seed-audio-1-5-whats-official-2026/"}
+ ],
+ "tags": ["Seed Audio", "ByteDance", "AI dubbing", "AI audio", "AI video"]
+}
