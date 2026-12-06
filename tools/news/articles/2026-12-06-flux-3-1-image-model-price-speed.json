@@ -1,0 +1,86 @@
+{
+ "date": "2026-12-06",
+ "slug": "flux-3-1-image-model-price-speed",
+ "title": "FLUX 3.1 Image: Black Forest Labs' new model makes and edits images in about 3 seconds",
+ "headline_html": "FLUX 3.1 Image makes and edits pictures in <span class=\"accent\">about 3 seconds</span>",
+ "seo_title": "FLUX 3.1 Image: Speed, Price and Features",
+ "description": "Black Forest Labs' FLUX 3.1 Image creates and edits images in about 3 seconds from $0.015 each, with up to 10 references. What it means for brand visuals.",
+ "dek": "Black Forest Labs released FLUX 3.1 Image on 3 December. The company says it creates or edits a standard image in about three seconds, costs from $0.015 per image, and can combine up to 10 reference pictures to place a product or character in a new scene.",
+ "card": {
+  "headline": "FLUX 3.1 Image: pictures in *about 3 seconds*",
+  "points": [
+   "Creates or edits a 1-megapixel image in about 3 seconds",
+   "From $0.015 per image, under a third of FLUX 3's price",
+   "Up to 10 reference images; mask-based edits; 4K output"
+  ],
+  "source": "Black Forest Labs / VP Land / XiaoHu.AI"
+ },
+ "tldr": [
+  "Black Forest Labs released FLUX 3.1 Image on 3 December 2026.",
+  "It creates or edits a 1-megapixel image in about three seconds, and a 16-megapixel (4K) image in under 15 seconds, per the company.",
+  "Fast mode costs $0.015 per image and Quality mode $0.030, against $0.048 for FLUX 3 Image.",
+  "Up to 10 reference images can be combined, and edits can be limited to a masked area.",
+  "It is available in Black Forest Labs' Image Studio and API, with a 50% launch discount until 17 December."
+ ],
+ "sections": [
+  {
+   "heading": "What happened",
+   "paragraphs": [
+    "Black Forest Labs, the company behind the FLUX image models, launched FLUX 3.1 Image on 3 December. It calls it the fastest frontier image model available: a standard 1-megapixel image, new or edited, takes about three seconds, and a 4K-sized 16-megapixel image takes under 15 seconds.",
+    "It is also much cheaper than the model it replaces. Fast mode costs $0.015 per image and Quality mode $0.030, compared with $0.048 for FLUX 3 Image, and input images are included in the price."
+   ]
+  },
+  {
+   "heading": "The key details",
+   "list": [
+    "<strong>Speed:</strong> about 3 seconds for a 1-megapixel image; under 15 seconds at 16 megapixels (company figures).",
+    "<strong>Price:</strong> $0.015 per image in Fast mode, $0.030 in Quality mode. A 50% launch discount runs until 17 December 2026.",
+    "<strong>References:</strong> up to 10 reference images in one request, for example to put the same product or character into a new setting.",
+    "<strong>Editing:</strong> mask-based edits change only the area you mark and leave the rest of the image alone.",
+    "<strong>Ranking:</strong> Black Forest Labs says it scores above Google's Nano Banana 2.1; the independent Artificial Analysis board places the Quality mode 7th for text-to-image and 8th for editing.",
+    "<strong>Access:</strong> Image Studio and the BFL API. Weights are closed, with commercial licences, fine-tuning on your own products or style, and self-hosting options."
+   ]
+  },
+  {
+   "heading": "The background",
+   "paragraphs": [
+    "Black Forest Labs released FLUX 3 Image in the autumn and a small FLUX 3 Klein model in October. Image models are now competing on speed and price as much as on looks, because brands want dozens of variations of the same product shot, not one perfect picture.",
+    "The speed and quality figures come from Black Forest Labs itself and have not been tested independently in detail yet, so it is worth trying on real briefs before switching."
+   ]
+  },
+  {
+   "heading": "What it means for brands",
+   "label": "Papad Pixels view",
+   "paragraphs": [
+    "Fast, cheap images with up to 10 references make product visuals much easier to scale: the same bottle, shoe or pack can be shown in many settings for a few cents each. Mask edits mean you can fix a label or swap a background without regenerating the whole picture.",
+    "For video, strong still frames are where most AI films start, so a better image model feeds straight into better motion. As an AI video production studio, we will test FLUX 3.1 for key frames in our <a href=\"/ai-video-ads\">AI video ads</a> alongside the models we already use."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "When was FLUX 3.1 Image released?",
+   "a": "Black Forest Labs released FLUX 3.1 Image on 3 December 2026."
+  },
+  {
+   "q": "How much does FLUX 3.1 Image cost?",
+   "a": "Fast mode costs $0.015 per 1-megapixel image and Quality mode $0.030, with a 50% launch discount until 17 December 2026."
+  },
+  {
+   "q": "How fast is FLUX 3.1 Image?",
+   "a": "Black Forest Labs says about three seconds for a 1-megapixel image and under 15 seconds for a 16-megapixel image."
+  },
+  {
+   "q": "How does FLUX 3.1 compare with Nano Banana?",
+   "a": "Black Forest Labs says it scores above Nano Banana 2.1; on the Artificial Analysis board its Quality mode ranks 7th for text-to-image."
+  }
+ ],
+ "sources": [
+  {"name": "Black Forest Labs on X: Introducing FLUX 3.1 Image", "url": "https://x.com/bfl_ai/status/2128552176729694556"},
+  {"name": "VP Land: Black Forest Labs launches FLUX 3.1 Image with 3-second generation", "url": "https://www.vp-land.com/stories/black-forest-labs-launches-flux-3-1-image-with-3-second-generation-and-mask-based-edits"},
+  {"name": "XiaoHu.AI: FLUX 3.1 Image, 3 seconds per image", "url": "https://xiaohu.ai/en/article/flux-3-1/"},
+  {"name": "Let's Data Science: FLUX 3.1 Image with 3-second generation", "url": "https://letsdatascience.com/news/black-forest-labs-releases-flux-31-image-with-3-second-gener-d24f9b7c"},
+  {"name": "kombitz: AI Image & Video Model News Roundup, 5 December 2026", "url": "https://www.kombitz.com/2026/12/05/ai-image-video-model-news-roundup-december-5-2026/"}
+ ],
+ "tags": ["FLUX", "Black Forest Labs", "AI images", "Product visuals", "AI advertising"]
+}
