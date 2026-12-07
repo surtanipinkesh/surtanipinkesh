@@ -1,0 +1,86 @@
+{
+ "date": "2026-12-07",
+ "slug": "chatgpt-ads-3-billion-run-rate",
+ "title": "ChatGPT ads hit a $3 billion run rate, measured on Cyber Monday",
+ "headline_html": "ChatGPT ads reach a <span class=\"accent\">$3 billion</span> run rate",
+ "seo_title": "ChatGPT Ads $3 Billion Run Rate: What It Means",
+ "description": "OpenAI's CFO says ChatGPT ads hit a $3 billion annual run rate, based on Cyber Monday sales. What the number means and what brands should take from it.",
+ "dek": "OpenAI's chief financial officer said on 3 December that ChatGPT's ad business reached a $3 billion annual run rate. The figure is Cyber Monday's ad sales multiplied by 365, so it shows a peak day rather than a normal one, but it confirms how quickly ads inside AI assistants are growing.",
+ "card": {
+  "headline": "ChatGPT ads hit a *$3 billion* run rate",
+  "points": [
+   "Based on one day: Cyber Monday ad sales x 365",
+   "Up from $1 billion in August and $2 billion weeks ago",
+   "OpenAI's CFO: it will take time to become a steady rate"
+  ],
+  "source": "OpenAI CFO at Axios AI+ / Storyboard18 / Sulat"
+ },
+ "tldr": [
+  "OpenAI's CFO said at the Axios AI+ Summit on 3 December that ChatGPT ads reached a $3 billion annual run rate.",
+  "The figure annualises a single day, Cyber Monday (30 November), so it reflects a peak shopping day.",
+  "OpenAI reported a $1 billion run rate on 31 August and passed $2 billion less than a month before the new figure.",
+  "The CFO said it will take a while for that to become a steady run rate.",
+  "Ads appear on ChatGPT's free plans; more than 100,000 advertisers have used the platform, per OpenAI."
+ ],
+ "sections": [
+  {
+   "heading": "What happened",
+   "paragraphs": [
+    "Speaking on stage at the Axios AI+ Summit on 3 December, OpenAI's chief financial officer said ChatGPT's advertising business had reached a $3 billion annualised run rate.",
+    "The number is built from one day. Several outlets confirmed it takes ad revenue from Cyber Monday, 30 November, and multiplies it by 365, which works out at roughly $8 million in ad sales that day. The CFO herself said it would take some time for that to become a steady run rate."
+   ]
+  },
+  {
+   "heading": "The key details",
+   "list": [
+    "<strong>The figure:</strong> a $3 billion annualised run rate for ChatGPT ads.",
+    "<strong>How it was measured:</strong> one day of revenue, Cyber Monday, multiplied by 365; roughly $8 million that day by outside estimates.",
+    "<strong>Growth:</strong> OpenAI announced a $1 billion run rate on 31 August, under 200 days after ads launched, and passed $2 billion less than a month before this figure.",
+    "<strong>Reach:</strong> OpenAI said in October that more than 100,000 advertisers had used ChatGPT ads, now running in 89 countries.",
+    "<strong>Where ads show:</strong> free and low-cost plans; the paid Plus, Pro and Enterprise plans stay ad-free.",
+    "<strong>Caveat:</strong> critics say annualising a peak shopping day makes the business look bigger than a normal week would."
+   ]
+  },
+  {
+   "heading": "The background",
+   "paragraphs": [
+    "OpenAI started showing ads in ChatGPT earlier this year and has expanded them quickly to more countries and more advertisers. Partners such as ad-tech platforms and Salesforce have started connecting their tools to ChatGPT ads in recent weeks.",
+    "The timing matches other holiday data. Adobe reported that visits to US retail sites from AI assistants rose 91% on Cyber Monday and converted far better than other traffic. Shoppers are using chatbots to research and compare products, and advertisers are following them."
+   ]
+  },
+  {
+   "heading": "What it means for brands",
+   "label": "Papad Pixels view",
+   "paragraphs": [
+    "Treat the $3 billion as a peak, not a promise, but the direction is clear: AI assistants are becoming a real ad channel, especially around big shopping moments. Brands that sell online should start testing it in small amounts and measure sales, not just clicks.",
+    "Ads inside a chat answer still need strong creative behind them, and the page or video a shopper lands on has to finish the job. As an AI video production studio, we make the <a href=\"/ai-video-ads\">AI video ads</a> and product videos that turn that click into a sale. See also our story on <a href=\"/ai-news/cyber-monday-ai-shopping-traffic-adobe\">Cyber Monday AI shopping traffic</a>."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How much do ChatGPT ads make?",
+   "a": "OpenAI's CFO said ChatGPT ads reached a $3 billion annual run rate in early December 2026, based on Cyber Monday revenue multiplied by 365."
+  },
+  {
+   "q": "Is the $3 billion ChatGPT ads figure a yearly total?",
+   "a": "No. It is one day of ad sales (Cyber Monday) scaled to a year, so it reflects a peak shopping day rather than a typical one."
+  },
+  {
+   "q": "How many advertisers use ChatGPT ads?",
+   "a": "OpenAI said in October 2026 that more than 100,000 advertisers had used ChatGPT ads, across 89 countries."
+  },
+  {
+   "q": "Do all ChatGPT users see ads?",
+   "a": "No. Ads appear on the free and lower-cost plans; Plus, Pro and Enterprise plans are ad-free."
+  }
+ ],
+ "sources": [
+  {"name": "Sulat AI & Tech News: OpenAI CFO says ChatGPT ads annualised a US$3B run rate", "url": "https://news.sulat.com/2026/12/06/sarah-friar-axios-interview/"},
+  {"name": "Storyboard18: ChatGPT Ads hits $3 billion run rate, but Cyber Monday fuels the projection", "url": "https://www.storyboard18.com/advertising/openai-ad-business-hits-3-billion-run-rate-on-cyber-monday-ws-l-116206.htm"},
+  {"name": "i10x: ChatGPT ads hit a $3B run rate on one day", "url": "https://i10x.ai/news/chatgpt-ads-3-billion-run-rate-cyber-monday-one-day-friar"},
+  {"name": "Exchange4media: ChatGPT Ads hits $3 billion run rate", "url": "https://www.exchange4media.com/digital-news/chatgpt-ads-hits-3-billion-run-rate-as-openais-overall-revenue-growth-stalls-161049.html"},
+  {"name": "OpenAI: ChatGPT Ads expands to 26 new countries, 100,000 advertisers", "url": "https://openai.com/index/chatgpt-ads-expands-26-new-countries/"}
+ ],
+ "tags": ["ChatGPT ads", "OpenAI", "AI advertising", "Cyber Monday", "AI search"]
+}
