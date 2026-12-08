@@ -1,0 +1,86 @@
+{
+ "date": "2026-12-08",
+ "slug": "happywan-wan-4-45-second-ai-video",
+ "title": "HappyWan (Wan 4.0): Alibaba's AI video model makes 45-second clips with sound",
+ "headline_html": "Alibaba's HappyWan makes <span class=\"accent\">45-second</span> AI videos with sound",
+ "seo_title": "HappyWan (Wan 4.0) AI Video: Length, Price, Features",
+ "description": "Alibaba's HappyWan, also called Wan 4.0, makes up to 45 seconds of video with dialogue and music in one go, with 70 references, from $0.05 a second.",
+ "dek": "HappyWan, the next video model from Alibaba's Wan team and also known as Wan 4.0, went live on 7 December. It creates up to 45 seconds of video with dialogue, music and sound in a single run, can follow up to 70 reference files, and starts at $0.05 per second.",
+ "card": {
+  "headline": "HappyWan: *45-second* AI video with sound",
+  "points": [
+   "Up to 45 seconds per run, with dialogue, music and sound",
+   "Up to 70 references: 50 images, 10 videos, 10 audio clips",
+   "From $0.05/s at 480p to $0.20/s at 1080p on fal"
+  ],
+  "source": "fal / TechNode / The Next Web / Unite.AI"
+ },
+ "tldr": [
+  "HappyWan, also called Wan 4.0, launched on 7 December 2026 on the fal platform.",
+  "It makes up to 45 seconds of video in one run, up from 30 seconds for Wan 3.0, with dialogue, music and sound.",
+  "One request can include up to 70 references: 50 images, 10 videos and 10 audio clips.",
+  "fal prices it at $0.05 per second at 480p, $0.10 at 720p and $0.20 at 1080p, with 50% off until 14 December.",
+  "It does text-to-video, image-to-video, reference-to-video and video editing."
+ ],
+ "sections": [
+  {
+   "heading": "What happened",
+   "paragraphs": [
+    "HappyWan, the new video model from Alibaba's Wan team, went live on 7 December on fal, a popular platform for running AI models. Before launch it was widely expected to be called Wan 4; fal says it is also known as Wan 4.0.",
+    "Its headline feature is length. One generation can run for up to 45 seconds, with dialogue, music and sound effects made at the same time, where most leading models stop at 15 to 30 seconds. TechNode reports Alibaba is also bringing it to its own apps, while The Next Web notes Alibaba had not published its own announcement at the time."
+   ]
+  },
+  {
+   "heading": "The key details",
+   "list": [
+    "<strong>Length:</strong> up to 45 seconds in a single run, up from 30 seconds for Wan 3.0.",
+    "<strong>Sound:</strong> dialogue, music and sound effects made together with the picture.",
+    "<strong>References:</strong> up to 70 in one request, made of up to 50 images, 10 video clips and 10 audio clips.",
+    "<strong>Consistency:</strong> fal says it keeps characters, props, settings and camera style the same across multi-shot sequences.",
+    "<strong>Modes:</strong> text-to-video, image-to-video, reference-to-video and editing of existing video.",
+    "<strong>Price on fal:</strong> $0.05 per second at 480p, $0.10 at 720p and $0.20 at 1080p; 50% off until 14 December 2026.",
+    "<strong>Open weights:</strong> not stated; the previous Wan 3.0 was closed."
+   ]
+  },
+  {
+   "heading": "The background",
+   "paragraphs": [
+    "Alibaba's Wan models have been among the most used AI video models, with earlier versions released openly. Wan 3.0 arrived in August 2026 with 30-second clips. Clip length has become a key race this year: Kling 4.0 and MAGI-2 also reached 30 seconds, and longer single takes mean fewer cuts and less stitching.",
+    "At 1080p, a full 45-second clip costs about $9 at the standard price, or about $4.50 during the launch discount. That is more per second than some rivals, but it covers a full ad-length clip in one go."
+   ]
+  },
+  {
+   "heading": "What it means for brands",
+   "label": "Papad Pixels view",
+   "paragraphs": [
+    "Forty-five seconds is longer than most social ads, so a full spot with voice, music and several shots can now come out of a single run. With up to 70 references, the product, people and locations can be locked in from the start, which is what brand work needs.",
+    "Longer clips also mean more places for errors to creep in, so every second still needs checking for product accuracy, hands and text. As an AI video production studio, we will test HappyWan next to the models we use today for <a href=\"/ai-video-ads\">AI video ads</a>. See also our story on <a href=\"/ai-news/magi-2-ai-video-model-price\">MAGI-2</a>."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is HappyWan?",
+   "a": "HappyWan, also called Wan 4.0, is the latest AI video model from Alibaba's Wan team. It launched on 7 December 2026 on fal."
+  },
+  {
+   "q": "How long can HappyWan videos be?",
+   "a": "Up to 45 seconds in a single generation, with dialogue, music and sound."
+  },
+  {
+   "q": "How much does HappyWan cost?",
+   "a": "On fal it costs $0.05 per second at 480p, $0.10 at 720p and $0.20 at 1080p, with 50% off until 14 December 2026."
+  },
+  {
+   "q": "Is HappyWan open source?",
+   "a": "That has not been stated. The previous version, Wan 3.0, did not have open weights."
+  }
+ ],
+ "sources": [
+  {"name": "PR Newswire: fal launches Alibaba's HappyWan AI video model", "url": "https://www.prnewswire.com/news-releases/fal-launches-alibabas-happywan-ai-video-model-302959545.html"},
+  {"name": "TechNode: Alibaba unveils HappyWan with up to 45 seconds of video in a single run", "url": "https://technode.com/2026/12/08/alibaba-unveils-happywan-ai-video-model-with-up-to-45-seconds-of-video-generation-in-a-single-run/"},
+  {"name": "The Next Web: Alibaba's Wan 4.0 makes 45-second AI videos", "url": "https://thenextweb.com/news/alibaba-happywan-wan-4-45-second-ai-video-fal"},
+  {"name": "Unite.AI: HappyWan arrives on fal with 45-second AI video generation", "url": "https://www.unite.ai/alibabas-happywan-arrives-on-fal-with-45-second-ai-video-generation/"}
+ ],
+ "tags": ["HappyWan", "Wan 4.0", "Alibaba", "AI video", "AI advertising"]
+}
