@@ -1,0 +1,87 @@
+{
+ "date": "2026-12-09",
+ "slug": "nano-banana-3-google-image-model-layers",
+ "title": "Google Nano Banana 3: editable layers, brand colours and 8K images",
+ "headline_html": "Google's Nano Banana 3 turns AI images into <span class=\"accent\">editable layers</span>",
+ "seo_title": "Nano Banana 3: Features, Layers and Price",
+ "description": "Google's Nano Banana 3 splits AI images into editable layers, keeps exact brand colours and fonts, and upscales to 8K. Features, price and what it means for brands.",
+ "dek": "Google released Nano Banana 3, its new image model, on 8 December. It can split a picture into separate editable layers, change one object while leaving the rest alone, use exact brand colours and named fonts, and output images up to 8K. It is live in the Gemini app, Search, Flow and the Gemini API.",
+ "card": {
+  "headline": "Nano Banana 3 turns images into *editable layers*",
+  "points": [
+   "Splits an image into 3 to 6 editable layers; edit one object only",
+   "Exact brand hex colours and named fonts; layered SVG via API",
+   "1K and 2K native, upscale to 4K and 8K; from about $0.03 an image"
+  ],
+  "source": "Bloomberg / Tech Startups / i10x / Kompozy"
+ },
+ "tldr": [
+  "Google launched Nano Banana 3 on 8 December 2026.",
+  "It can split an image into 3 to 6 editable layers and cut objects out onto transparent backgrounds.",
+  "It follows exact hex colours and named fonts, and the API can export layered SVG files with editable text.",
+  "Images come out at 1K or 2K and can be upscaled to 4K or 8K.",
+  "It is in the Gemini app, Google Search, Flow and the paid Gemini API, from about $0.034 per 1K image."
+ ],
+ "sections": [
+  {
+   "heading": "What happened",
+   "paragraphs": [
+    "Google released the third generation of its Nano Banana image model on 8 December. Bloomberg reported that the new version lets people change details in an image without rewriting the whole prompt, and adds templates and custom company branding.",
+    "The biggest change is layers. Instead of one flat picture, Nano Banana 3 can split an image into separate parts that can be moved, swapped or edited on their own, which is how designers already work in tools like Photoshop."
+   ]
+  },
+  {
+   "heading": "The key details",
+   "list": [
+    "<strong>Layers:</strong> splits one image into 3 to 6 editable layers and can cut objects out onto transparent PNGs.",
+    "<strong>Targeted edits:</strong> change one object while the rest of the scene stays exactly the same.",
+    "<strong>Brand control:</strong> exact hex colours and named fonts; through the API it can export layered SVG files with live, editable text.",
+    "<strong>Resolution:</strong> native 1K and 2K, with upscaling to 4K and 8K.",
+    "<strong>Where to use it:</strong> the Gemini app, Google Search, Google Flow and the Gemini API (paid tier only, no free tier).",
+    "<strong>API price:</strong> about $0.034 per image at 1K, $0.05 at 2K, $0.11 at 4K and $0.34 at 8K, with batch jobs at half price, as reported from Google's pricing page.",
+    "<strong>Early users:</strong> reported early-access partners include Adobe, Shopify, Klarna, Runway, Publicis and Omnicom."
+   ]
+  },
+  {
+   "heading": "The background",
+   "paragraphs": [
+    "Nano Banana became one of the most popular AI image tools after its first release in 2025, followed by Nano Banana Pro and Nano Banana 2.1 this year. Rivals have moved fast too: Black Forest Labs released FLUX 3.1 Image only last week, focused on speed and price.",
+    "Google is aiming this release at professional design work rather than fun edits. Layers, exact colours and editable text are what brand and agency teams need before an AI image can go into a real campaign."
+   ]
+  },
+  {
+   "heading": "What it means for brands",
+   "label": "Papad Pixels view",
+   "paragraphs": [
+    "For brand visuals, the hard part has never been making a pretty picture. It is keeping the logo, colours, fonts and product exactly right, then making small changes without starting over. Layers and exact colour control go straight at that problem.",
+    "Strong still frames are also where most AI video starts, so better, editable key frames feed straight into better motion. As an AI video production studio, we will test Nano Banana 3 for the key frames behind our <a href=\"/ai-video-ads\">AI video ads</a>. See also our story on <a href=\"/ai-news/flux-3-1-image-model-price-speed\">FLUX 3.1 Image</a>."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "When was Nano Banana 3 released?",
+   "a": "Google released Nano Banana 3 on 8 December 2026."
+  },
+  {
+   "q": "What is new in Nano Banana 3?",
+   "a": "Editable layers, targeted edits to single objects, exact brand colours and fonts, layered SVG export through the API, and upscaling to 4K and 8K."
+  },
+  {
+   "q": "How much does Nano Banana 3 cost?",
+   "a": "On the paid Gemini API it costs about $0.034 per 1K image, rising to about $0.34 at 8K, with batch jobs at half price, as reported from Google's pricing page."
+  },
+  {
+   "q": "Where can I use Nano Banana 3?",
+   "a": "In the Gemini app, Google Search, Google Flow and the Gemini API."
+  }
+ ],
+ "sources": [
+  {"name": "Bloomberg: Google launches Nano Banana 3 AI model for image generation and editing", "url": "https://bloomberg.com/news/articles/2026-12-08/google-debuts-updated-ai-model-for-generating-editing-images"},
+  {"name": "Tech Startups: Google launches Nano Banana 3 with editable layers and 8K upscaling", "url": "https://techstartups.com/2026/12/08/google-launches-nano-banana-3-its-most-advanced-ai-image-model-yet-with-precise-editing-editable-layers-and-8k-upscaling/"},
+  {"name": "i10x: Nano Banana 3 API price, 8K and availability", "url": "https://i10x.ai/news/nano-banana-3-launch-gemini-api-pricing-8k-layers-availability"},
+  {"name": "Kompozy: Google launches Nano Banana 3 with layer-based editing", "url": "https://kompozy.io/news/google-nano-banana-3-launch"},
+  {"name": "TechBuzz: Google Flow gets Nano Banana 3", "url": "https://techbuzz.ai/articles/google-flow-gets-nano-banana-3-ai-model-for-image-editing"}
+ ],
+ "tags": ["Nano Banana 3", "Google", "Gemini", "AI images", "Brand design"]
+}
