@@ -1,0 +1,74 @@
+{
+ "date": "2026-12-10",
+ "slug": "midjourney-v9-release-live-preview",
+ "title": "Midjourney V9 is out: live previews as you type, thinking mode and 4K upscaling",
+ "headline_html": "Midjourney V9 shows your image <span class=\"accent\">as you type</span>",
+ "seo_title": "Midjourney V9 Release: Live Preview, 4K, Features",
+ "description": "Midjourney V9 is now the default model. It previews images live as you type, adds a thinking mode for complex prompts and a 4K upscaler. What it means for brands.",
+ "dek": "Midjourney released V9 on 9 December and made it the default model for everyone, replacing V8.2. Its headline feature is a live preview that updates while you type the prompt. It also adds a thinking mode for complex prompts, a 4K upscaler and support for much longer prompts.",
+ "card": {
+  "headline": "Midjourney V9 shows your image *as you type*",
+  "points": [
+   "Now the default model, replacing V8.2 (still available)",
+   "Live preview updates as you type or change settings",
+   "Thinking mode for complex prompts, plus 4K upscaling"
+  ],
+  "source": "AlphaSignal / KuCoin News / Lookonchain"
+ },
+ "tldr": [
+  "Midjourney launched V9 on 9 December 2026.",
+  "V9 is now the default model for all users; V8.2 stays available as a fallback.",
+  "A live preview in the prompt box updates as you type or change parameters.",
+  "New thinking mode for complex prompts, a 4K upscaler and much longer prompts.",
+  "Edits to V9 images still use the upgraded V8.2 editing model, according to Midjourney's documentation as reported."
+ ],
+ "sections": [
+  {
+   "heading": "What happened",
+   "paragraphs": [
+    "Midjourney released version 9 of its image model on 9 December and switched the whole community to it by default. The previous default, V8.2, can still be chosen if people prefer it.",
+    "The biggest change is how you work with it. Instead of writing a full prompt, pressing generate and waiting, V9 shows a preview in the prompt box that changes as you type a few words or adjust settings. That turns prompting into something closer to sketching."
+   ]
+  },
+  {
+   "heading": "The key details",
+   "list": [
+    "<strong>Default model:</strong> V9 replaces V8.2 as the default for everyone; V8.2 stays available.",
+    "<strong>Live preview:</strong> the image preview updates while you type or change parameters, before you commit to a full generation.",
+    "<strong>Thinking mode:</strong> a new mode for complex prompts that reasons about the request before drawing.",
+    "<strong>4K upscaler:</strong> a new upscaler takes images to 4K.",
+    "<strong>Longer prompts:</strong> reports say V9 accepts prompts several times longer than V8.2.",
+    "<strong>Editing:</strong> V9 does not ship its own editing model; edits to V9 images use the upgraded V8.2 editor, as reported from Midjourney's documentation.",
+    "<strong>Open questions:</strong> launch coverage does not yet confirm what thinking mode or live previews cost in GPU time."
+   ]
+  },
+  {
+   "heading": "The background",
+   "paragraphs": [
+    "Midjourney is one of the best-known AI image tools, popular with designers and agencies for its look and style.",
+    "The launch lands in a busy week for image models. Google released Nano Banana 3, with editable layers and exact brand colours, only a day earlier, and Black Forest Labs shipped FLUX 3.1 the week before."
+   ]
+  },
+  {
+   "heading": "What it means for brands",
+   "label": "Papad Pixels view",
+   "paragraphs": [
+    "Live previews make the early, messy part of creative work much faster. Teams can try ten directions for a campaign look in the time one used to take, and spot a wrong idea before spending a generation on it.",
+    "Midjourney is still strongest at mood and style, while tools like Nano Banana 3 lead on exact brand control. As an AI video production studio, we use the best tool for each step: Midjourney-style exploration for the look, then precise key frames for our <a href=\"/ai-video-ads\">AI video ads</a>. See also our story on <a href=\"/ai-news/nano-banana-3-google-image-model-layers\">Nano Banana 3</a>."
+   ]
+  }
+ ],
+ "faq": [
+  {"q": "When was Midjourney V9 released?", "a": "Midjourney released V9 on 9 December 2026 and made it the default model the same day."},
+  {"q": "What is new in Midjourney V9?", "a": "A live preview that updates as you type, a thinking mode for complex prompts, a 4K upscaler and support for longer prompts."},
+  {"q": "Can I still use Midjourney V8.2?", "a": "Yes. V9 is the new default, but V8.2 remains available as a fallback."},
+  {"q": "Does Midjourney V9 have a new editor?", "a": "Not as reported: edits to V9 images use the upgraded V8.2 editing model, according to Midjourney's documentation."}
+ ],
+ "sources": [
+  {"name": "AlphaSignal: Midjourney V9 ships 4K upscaling, live previews and thinking mode", "url": "https://alphasignal.ai/news/midjourney-v9-ships-4k-upscaling-live-previews-and-thinking-mode"},
+  {"name": "KuCoin News: Midjourney V9 launches with real-time preview", "url": "https://www.kucoin.com/news/flash/midjourney-v9-launches-with-real-time-preview-and-enhanced-editing-features"},
+  {"name": "Lookonchain: Midjourney launches V9, generates images as you type", "url": "https://www.lookonchain.com/feeds/85077"},
+  {"name": "explainx: Midjourney V9 launch, what is confirmed vs claimed", "url": "https://explainx.ai/blog/midjourney-v9-live-previews-thinking-mode-4k-upscaler-claimed-vs-verified-december-2026"}
+ ],
+ "tags": ["Midjourney", "Midjourney V9", "AI images", "Creative workflow"]
+}
