@@ -1,0 +1,74 @@
+{
+ "date": "2026-12-11",
+ "slug": "flux-3-1-video-reference-to-video",
+ "title": "FLUX 3.1 Video: Black Forest Labs' new model builds clips from up to 8 references, with sound",
+ "headline_html": "FLUX 3.1 Video turns <span class=\"accent\">8 references</span> into one clip with sound",
+ "seo_title": "FLUX 3.1 Video: Features, References and Price",
+ "description": "Black Forest Labs released FLUX 3.1 Video: up to 8 image, video and audio references in one request, 5 to 20 second clips with synced sound, up to 4K.",
+ "dek": "Black Forest Labs released FLUX 3.1 Video on 9 December, a reference-to-video model that combines up to eight images, video clips and audio files in one request. Every clip comes with synchronized sound, runs 5 to 20 seconds and can go up to 4K. It is available through the BFL API, FLUX Studio, OpenRouter and fal.",
+ "card": {
+  "headline": "FLUX 3.1 Video turns *8 references* into one clip",
+  "points": [
+   "Mix up to 8 images, video clips and audio files per request",
+   "5 to 20 second clips, sound included, from 720p up to 4K",
+   "Priced per second; on BFL API, FLUX Studio, OpenRouter, fal"
+  ],
+  "source": "Black Forest Labs / fal / AlphaSignal"
+ },
+ "tldr": [
+  "Black Forest Labs launched FLUX 3.1 Video on 9 December 2026.",
+  "It takes one to eight references per request: images, video clips and audio.",
+  "Every clip has synchronized sound; audio references help keep a character's voice the same across scenes.",
+  "Clips run 5 to 20 seconds, from 720p up to 4K.",
+  "Black Forest Labs says it debuted at number 1 on Design Arena's reference-to-video leaderboards."
+ ],
+ "sections": [
+  {
+   "heading": "What happened",
+   "paragraphs": [
+    "Black Forest Labs, the company behind the FLUX image models, released FLUX 3.1 Video on 9 December. It is a reference-to-video model: instead of describing everything in words, you show it the people, products, places and sounds you want, and it builds a clip around them.",
+    "It arrives days after the company's FLUX 3.1 Image release and makes the FLUX family a full image-and-video toolkit."
+   ]
+  },
+  {
+   "heading": "The key details",
+   "list": [
+    "<strong>References:</strong> one to eight per request, mixing images, video clips and audio. Only the first 20 seconds of a video reference are used; image and audio files are capped at 20 MB.",
+    "<strong>Sound:</strong> every clip comes with a synchronized audio track. Audio can also be a reference, which helps keep a character's voice consistent from scene to scene.",
+    "<strong>Output:</strong> 5 to 20 second MP4 clips, from 720p up to 4K.",
+    "<strong>Where to use it:</strong> the BFL API, the browser-based FLUX Studio, OpenRouter and fal.",
+    "<strong>Ranking:</strong> Black Forest Labs says it debuted at number 1 on Design Arena's reference-to-video leaderboards.",
+    "<strong>Price:</strong> charged per second of video, varying by speed mode and resolution. Reported figures differ, so check the official BFL pricing page before budgeting."
+   ]
+  },
+  {
+   "heading": "The background",
+   "paragraphs": [
+    "Reference-to-video has become the main battleground for AI video this year, because it is how creators keep the same face, product and style across shots. Alibaba's HappyWan, launched on 7 to 8 December, also accepts dozens of references and makes clips up to 45 seconds.",
+    "Black Forest Labs is best known for its FLUX image models, which are widely used inside other creative tools. FLUX 3.1 Video brings that same approach to moving pictures."
+   ]
+  },
+  {
+   "heading": "What it means for brands",
+   "label": "Papad Pixels view",
+   "paragraphs": [
+    "Being able to hand a model your exact product shots, your spokesperson and your sonic logo in one request is what brand video needs. Eight references is enough to cover a product, a person, a location and a voice, which means fewer clips that look 'almost right'.",
+    "As an AI video production studio, we will test FLUX 3.1 Video against our current tools for product consistency in our <a href=\"/ai-video-ads\">AI video ads</a>. See also our stories on <a href=\"/ai-news/flux-3-1-image-model-price-speed\">FLUX 3.1 Image</a> and <a href=\"/ai-news/happywan-wan-4-45-second-ai-video\">HappyWan</a>."
+   ]
+  }
+ ],
+ "faq": [
+  {"q": "When was FLUX 3.1 Video released?", "a": "Black Forest Labs released FLUX 3.1 Video on 9 December 2026."},
+  {"q": "How many references can FLUX 3.1 Video use?", "a": "One to eight per request, mixing images, video clips and audio files."},
+  {"q": "Does FLUX 3.1 Video make sound?", "a": "Yes. Every clip comes with a synchronized audio track, and you can give audio as a reference."},
+  {"q": "Where can I use FLUX 3.1 Video?", "a": "Through the BFL API, FLUX Studio in the browser, OpenRouter and fal."}
+ ],
+ "sources": [
+  {"name": "Black Forest Labs: FLUX 3.1 Video, ranked #1 for reference-to-video", "url": "https://bfl.ai/blog/flux-3-1-video"},
+  {"name": "fal: FLUX 3.1 Video reference-to-video API", "url": "https://fal.ai/models/blackforestlabs/flux-3.1/reference-to-video"},
+  {"name": "AlphaSignal: FLUX 3.1 Video generates synchronized audio clips", "url": "https://alphasignal.ai/news/black-forest-labs-flux-3-1-video-generates-synchronized-audio-clips-2-4x-faster"},
+  {"name": "Neurohive: FLUX 3.1 Video ranking, pricing, features", "url": "https://neurohive.io/en/news/flux-3-1-video-black-forest-labs/"},
+  {"name": "ai.info: Black Forest Labs releases FLUX 3.1 Video with audio references", "url": "https://ai.info/news/black-forest-labs-flux-3-1-video-audio-references"}
+ ],
+ "tags": ["FLUX 3.1 Video", "Black Forest Labs", "AI video", "Reference to video"]
+}
