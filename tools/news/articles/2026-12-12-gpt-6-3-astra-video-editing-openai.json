@@ -1,0 +1,74 @@
+{
+ "date": "2026-12-12",
+ "slug": "gpt-6-3-astra-video-editing-openai",
+ "title": "GPT-6.3 Astra: OpenAI's new flagship watches video directly and is better at editing it",
+ "headline_html": "OpenAI's GPT-6.3 Astra can now <span class=\"accent\">watch and edit video</span>",
+ "seo_title": "GPT-6.3 Astra: Video Input, Editing and Persistent Mode",
+ "description": "OpenAI released GPT-6.3 Astra on 11 December: it takes video and audio in directly, is better at editing video and animation, and can work on one task for a day.",
+ "dek": "OpenAI released GPT-6.3 Astra on 11 December as the new flagship model in ChatGPT. It takes video and sound in directly instead of reading transcripts and still frames, and OpenAI says it is substantially better at creating and editing videos and animations. A new Persistent mode lets it keep working on one request for up to a day.",
+ "card": {
+  "headline": "GPT-6.3 Astra can now *watch and edit* video",
+  "points": [
+   "Takes video and sound in directly, not transcripts or stills",
+   "OpenAI: substantially better at editing video and animation",
+   "Persistent mode works on one request for up to a day"
+  ],
+  "source": "OpenAI / The Decoder / VentureBeat"
+ },
+ "tldr": [
+  "OpenAI released GPT-6.3 Astra on 11 December 2026, the successor to GPT-6.2 Astra.",
+  "It processes video and audio directly, grouping video frames together so it uses fewer tokens.",
+  "OpenAI says it is substantially better at creating and editing videos and animations; its demo was a three-angle music video cut to the melody.",
+  "A new Persistent mode lets the model spend hours, even a full day, on a single request.",
+  "It is rolling out in ChatGPT and Codex for paid plans, and in the API at the same price as GPT-6.2 Astra."
+ ],
+ "sections": [
+  {
+   "heading": "What happened",
+   "paragraphs": [
+    "OpenAI launched GPT-6.3 Astra on 11 December as its new flagship model for ChatGPT, Codex and the API. The headline change for creative teams is how it handles media: it now takes in sound and video directly, instead of working from a transcript and a handful of still frames.",
+    "OpenAI also says the model is substantially better at creating and editing videos and animations. In its launch demo, the model cut a music video from three camera angles in time with the melody."
+   ]
+  },
+  {
+   "heading": "The key details",
+   "list": [
+    "<strong>Video and audio in:</strong> the model watches and listens to clips directly. It encodes several video frames together, which uses fewer tokens than reading each frame on its own.",
+    "<strong>Editing, not a new video generator:</strong> the announcement does not name a new video generation model. The gains are in understanding, cutting and assembling video and animation.",
+    "<strong>Persistent mode:</strong> the model can spend much longer on one request, even over a day. OpenAI's example is building a custom renderer for an animation and spending hours fine-tuning its lighting.",
+    "<strong>Who gets it:</strong> rolling out in ChatGPT and Codex for Plus, Pro, Business, Edu and Enterprise users, and in the API as gpt-6.3-astra.",
+    "<strong>Price and speed:</strong> API pricing is unchanged from GPT-6.2 Astra, at $8 per million input tokens and $40 per million output tokens. OpenAI says it runs 25% faster than its predecessor."
+   ]
+  },
+  {
+   "heading": "The background",
+   "paragraphs": [
+    "Until now, most AI assistants 'watched' a video by sampling a few frames and reading a transcript, which misses timing, movement and music. Taking video and audio in directly is what makes tasks like cutting to a beat or checking continuity possible.",
+    "The Decoder reports that OpenAI's own marketing teams use the model to turn storyboards into videos. Early hands-on reviews are still limited, so the editing claims have not yet been widely tested outside OpenAI."
+   ]
+  },
+  {
+   "heading": "What it means for brands",
+   "label": "Papad Pixels view",
+   "paragraphs": [
+    "The hard part of AI video has never been only making clips. It is reviewing them, picking the best takes, cutting them to music and keeping a brand's look consistent. A model that can actually watch footage and edit it moves AI into that part of the work.",
+    "As an AI video production studio, we see this as a tool for faster rough cuts and checks, not a replacement for a director's eye. Generation still comes from dedicated video models such as <a href=\"/ai-news/flux-3-1-video-reference-to-video\">FLUX 3.1 Video</a>. See how we put it all together in our <a href=\"/ai-video-ads\">AI video ads</a>."
+   ]
+  }
+ ],
+ "faq": [
+  {"q": "When was GPT-6.3 Astra released?", "a": "OpenAI released GPT-6.3 Astra on 11 December 2026."},
+  {"q": "Can GPT-6.3 Astra make videos?", "a": "OpenAI says it is substantially better at creating and editing videos and animations, but the announcement does not name a new video generation model. Its strength is understanding and editing video."},
+  {"q": "What is Persistent mode?", "a": "A mode where the model spends much longer on one request, up to about a day, exploring approaches and improving its work."},
+  {"q": "Who can use GPT-6.3 Astra?", "a": "It is rolling out in ChatGPT and Codex for Plus, Pro, Business, Edu and Enterprise users, and in the API as gpt-6.3-astra."}
+ ],
+ "sources": [
+  {"name": "OpenAI on X: GPT-6.3 Astra launch", "url": "https://x.com/OpenAI/status/2131466959531442389"},
+  {"name": "OpenAI on X: Persistent mode", "url": "https://x.com/OpenAI/status/2131479151567843480"},
+  {"name": "The Decoder: OpenAI launches GPT-6.3 Astra with direct audio-video processing", "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/"},
+  {"name": "VentureBeat: GPT-6.3 Astra with native audio-video perception and Persistent mode", "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode"},
+  {"name": "MacRumors: OpenAI launches GPT-6.3 Astra as new ChatGPT flagship", "url": "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/"},
+  {"name": "HeyEddie: GPT-6.3 Astra video editing, a first test", "url": "https://www.heyeddie.ai/learn/eddie/gpt-6-3-astra-video-editing"}
+ ],
+ "tags": ["GPT-6.3 Astra", "OpenAI", "AI video editing", "ChatGPT"]
+}
