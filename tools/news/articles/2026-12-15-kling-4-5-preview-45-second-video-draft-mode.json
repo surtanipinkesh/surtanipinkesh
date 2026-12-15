@@ -1,0 +1,72 @@
+{
+ "date": "2026-12-15",
+ "slug": "kling-4-5-preview-45-second-video-draft-mode",
+ "title": "Kling 4.5 Preview: 45-second AI video in one pass, with a cheaper 480p draft mode",
+ "headline_html": "Kling 4.5 makes <span class=\"accent\">45-second</span> AI videos in one go",
+ "seo_title": "Kling 4.5 Preview: 45-Second Video and Draft Mode",
+ "description": "Kling AI launched Kling 4.5 Preview on 14 December: single videos of 3 to 45 seconds, a 480p draft mode before the 1080p final, and dialogue in 18+ languages.",
+ "dek": "Kling AI launched Kling 4.5 Preview on 14 December. It generates a single video of 3 to 45 seconds from text or an image, adds a cheaper 480p draft mode for testing ideas before the final 1080p render, and supports dialogue in more than 18 languages. Subscribers get early access now.",
+ "card": {
+  "headline": "Kling 4.5 makes *45-second* videos in one go",
+  "points": [
+   "Text or image to video, 3 to 45 seconds in a single pass",
+   "Draft in 480p first, then render the final in 1080p",
+   "Dialogue in 18+ languages; early access for subscribers"
+  ],
+  "source": "Kling AI"
+ },
+ "tldr": [
+  "Kling AI launched Kling 4.5 Preview on 14 December 2026.",
+  "One generation can now run from 3 to 45 seconds, from text or from an image.",
+  "A new draft mode makes cheaper 480p previews so you can test stories, movement and camera before the final 1080p render.",
+  "Dialogue is supported in more than 18 languages.",
+  "Subscribers get early access on the website and through MCP; enterprise customers and developers can use the API."
+ ],
+ "sections": [
+  {
+   "heading": "What happened",
+   "paragraphs": [
+    "Kling AI, the video model from Kuaishou, launched Kling 4.5 Preview on 14 December. The headline change is length: a single generation can now run up to 45 seconds. Kling 4.0, launched in October, topped out at 30 seconds.",
+    "Kling says the longer clips give creators room to set up a story, build the action and reach a turning point in one continuous shot, instead of stitching short clips together."
+   ]
+  },
+  {
+   "heading": "The key details",
+   "list": [
+    "<strong>Length:</strong> 3 to 45 seconds per generation, in text-to-video and image-to-video modes.",
+    "<strong>Draft mode:</strong> try storylines, character movement and camera setups as 480p previews, then render the chosen version in 1080p. Kling has not yet published the draft price.",
+    "<strong>Dialogue:</strong> support for more than 18 languages.",
+    "<strong>Access:</strong> early access for subscribers worldwide on the Kling website and through MCP, and API access for enterprise customers and developers.",
+    "<strong>Scale:</strong> Kling says it has served more than 100 million users and over 50,000 enterprise customers."
+   ]
+  },
+  {
+   "heading": "The background",
+   "paragraphs": [
+    "Clip length has become a race. Alibaba's HappyWan, launched a week earlier, also makes clips of up to 45 seconds. Longer single takes matter because every cut between separately generated clips is a chance for a face, product or setting to change.",
+    "This is a preview, so details such as final pricing may still change."
+   ]
+  },
+  {
+   "heading": "What it means for brands",
+   "label": "Papad Pixels view",
+   "paragraphs": [
+    "Forty-five seconds covers a full social ad or a 30-second spot with room to spare, in one consistent take. The draft mode matters just as much: testing ideas cheaply at low resolution before paying for the final render is how a real production works.",
+    "As an AI video production studio, we will test Kling 4.5 for longer product stories in our <a href=\"/ai-video-ads\">AI video ads</a>. See also our stories on <a href=\"/ai-news/kling-4-launch-30-second-ai-video\">Kling 4.0</a> and <a href=\"/ai-news/happywan-wan-4-45-second-ai-video\">HappyWan</a>."
+   ]
+  }
+ ],
+ "faq": [
+  {"q": "When did Kling 4.5 launch?", "a": "Kling AI launched Kling 4.5 Preview on 14 December 2026."},
+  {"q": "How long can a Kling 4.5 video be?", "a": "From 3 to 45 seconds in a single generation, from text or an image."},
+  {"q": "What is Kling 4.5 draft mode?", "a": "A cheaper 480p preview mode for testing stories, movement and camera before rendering the final video in 1080p."},
+  {"q": "Who can use Kling 4.5 Preview?", "a": "Kling subscribers worldwide get early access on the website and through MCP. Enterprise customers and developers can use the API."}
+ ],
+ "sources": [
+  {"name": "Kling AI blog: Kling 4.5 Preview is now live", "url": "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access"},
+  {"name": "Kling AI on X: Kling 4.5 Preview is now live", "url": "https://x.com/Kling_ai/status/2132491106470564172"},
+  {"name": "Zawya: Kling AI launches Kling 4.5 Preview", "url": "https://www.zawya.com/en/press-release/asia-press-releases/kling-ai-launches-kling-4.5-preview-bringing-45-second-video-generation-and-cost-effective-draft-mode-to-creators-2942062"},
+  {"name": "Technuter: Kling AI launches Kling 4.5 Preview", "url": "https://technuter.com/artificial-intelligence/kling-ai-launches-kling-4-5-preview.html"}
+ ],
+ "tags": ["Kling 4.5", "Kling AI", "AI video", "Long-form AI video"]
+}
