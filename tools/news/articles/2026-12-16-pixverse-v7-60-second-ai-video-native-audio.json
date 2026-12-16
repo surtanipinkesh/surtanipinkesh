@@ -1,0 +1,74 @@
+{
+ "date": "2026-12-16",
+ "slug": "pixverse-v7-60-second-ai-video-native-audio",
+ "title": "PixVerse V7: 60-second AI video with sound, up to 40 shots and 2K output",
+ "headline_html": "PixVerse V7 makes <span class=\"accent\">60-second</span> AI videos with sound",
+ "seo_title": "PixVerse V7: 60-Second AI Video With Native Audio",
+ "description": "PixVerse launched V7 on 15 December: up to 60 seconds of video with native audio in one pass (beta), up to 40 shots, 2K output and timing control to 0.1 seconds.",
+ "dek": "PixVerse launched its V7 video model on 15 December. A new beta mode makes up to 60 seconds of continuous video with dialogue, music and sound effects in a single pass, with up to 40 shots, output up to 2K and timing control down to a tenth of a second.",
+ "card": {
+  "headline": "PixVerse V7 makes *60-second* videos with sound",
+  "points": [
+   "Up to 60 seconds with native audio in one pass (beta)",
+   "Up to 40 shots, with timing control to 0.1 seconds",
+   "Direct output up to 2K; PixVerse claims about 75% lower cost"
+  ],
+  "source": "PixVerse / Business Wire"
+ },
+ "tldr": [
+  "PixVerse launched its V7 video model on 15 December 2026.",
+  "A beta mode makes up to 60 seconds of continuous video with native audio (dialogue, music and sound effects) in a single pass.",
+  "One generation can hold up to 40 shots, and cuts, lines and effects can be timed to 0.1 seconds.",
+  "Output goes up to 2K.",
+  "PixVerse says V7 costs about 75% less to generate than some comparable flagship models, and ranks first for text-to-video on Artificial Analysis. Both are the company's own claims."
+ ],
+ "sections": [
+  {
+   "heading": "What happened",
+   "paragraphs": [
+    "PixVerse, an AI video platform that says it has more than 170 million registered users, launched its flagship V7 model on 15 December. The headline change is length: a beta mode generates up to 60 seconds of continuous video, with sound, in one pass.",
+    "That goes past the 45-second single takes that Kling 4.5 Preview and Alibaba's HappyWan launched in the past two weeks."
+   ]
+  },
+  {
+   "heading": "The key details",
+   "list": [
+    "<strong>Length:</strong> clips of up to 60 seconds in a single pass. The 60-second mode is in beta.",
+    "<strong>Audio:</strong> native audio generated with the video, including dialogue, music and sound effects.",
+    "<strong>Shots:</strong> up to 40 shots in one generation.",
+    "<strong>Timing:</strong> cuts, dialogue and effects can be placed with 0.1-second precision.",
+    "<strong>Resolution:</strong> direct output up to 2K.",
+    "<strong>Cost:</strong> PixVerse says V7 costs about 75% less to generate than some comparable flagship models. It has not named those models, and published prices vary between platforms.",
+    "<strong>Access:</strong> PixVerse says V7 is available on its web and mobile apps, through its API platform and on selected partner platforms."
+   ]
+  },
+  {
+   "heading": "The background",
+   "paragraphs": [
+    "PixVerse says V7 ranks first for text-to-video on the Artificial Analysis leaderboard, up from 26th place for its previous V6 Max model. That ranking and the cost saving come from PixVerse's own launch material and have not yet been independently tested.",
+    "Some early testers reported that API pricing was not yet listed when the model launched, so details may still change."
+   ]
+  },
+  {
+   "heading": "What it means for brands",
+   "label": "Papad Pixels view",
+   "paragraphs": [
+    "A full minute with sound and up to 40 shots is enough for a complete product story, not just a single scene. Fine timing control matters too: being able to land a cut or a line on an exact beat is what separates a usable ad from a nice-looking clip.",
+    "As an AI video production studio, we will test V7 for longer, multi-shot <a href=\"/ai-video-ads\">AI video ads</a>. See also our stories on <a href=\"/ai-news/kling-4-5-preview-45-second-video-draft-mode\">Kling 4.5</a> and <a href=\"/ai-news/happywan-wan-4-45-second-ai-video\">HappyWan</a>."
+   ]
+  }
+ ],
+ "faq": [
+  {"q": "When did PixVerse V7 launch?", "a": "PixVerse launched V7 on 15 December 2026."},
+  {"q": "How long can a PixVerse V7 video be?", "a": "Up to 60 seconds of continuous video with native audio in one pass. The 60-second mode is in beta."},
+  {"q": "What resolution does PixVerse V7 support?", "a": "Direct output up to 2K."},
+  {"q": "Where can I use PixVerse V7?", "a": "PixVerse says V7 is available on its web and mobile apps, through its API platform and on selected partner platforms."}
+ ],
+ "sources": [
+  {"name": "Bastille Post (Business Wire): PixVerse unveils V7", "url": "https://www.bastillepost.com/global/article/6457314-pixverse-unveils-v7-frontier-ai-video-model-with-greater-speed-precision-and-lower-cost-2"},
+  {"name": "N Globe News: PixVerse launches V7 video model", "url": "https://nglobenews.com/en/article/pixverse-v7-60-second-native-audio-video-model-2026-12-15"},
+  {"name": "AlphaSignal: PixVerse V7 ranks No. 1 in text-to-video", "url": "https://alphasignal.ai/news/pixverse-v7-jumps-from-no-26-to-no-1-in-text-to-video"},
+  {"name": "Ground Truth: PixVerse V7 access and quality unverified", "url": "https://groundtruth.day/news/pixverse-v7-launch-availability-unconfirmed.html"}
+ ],
+ "tags": ["PixVerse V7", "PixVerse", "AI video", "Native audio", "Long-form AI video"]
+}
