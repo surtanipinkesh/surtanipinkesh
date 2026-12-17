@@ -1,0 +1,72 @@
+{
+ "date": "2026-12-17",
+ "slug": "meta-muse-video-2-30-second-ai-video-ads",
+ "title": "Meta Muse Video 2: 30-second AI video with sound, headed for Meta's ad tools",
+ "headline_html": "Meta's Muse Video 2 makes <span class=\"accent\">30-second</span> videos with sound",
+ "seo_title": "Meta Muse Video 2: 30-Second AI Video for Ads",
+ "description": "Meta launched Muse Video 2 and Muse Image 2 on 16 December: 4 to 30 second 720p clips with synced audio at $0.08 per second, planned for Meta's ad tools.",
+ "dek": "Meta launched Muse Video 2 and Muse Image 2 on 16 December. The video model makes clips of 4 to 30 seconds at 720p with synced audio, can extend and edit videos, and costs $0.08 per second through Meta's API. Meta says both models will power image and video generation in its advertising tools.",
+ "card": {
+  "headline": "Meta's Muse Video 2 makes *30-second* videos with sound",
+  "points": [
+   "4 to 30 second clips at 720p with synced audio",
+   "Extend and edit videos; API price $0.08 per second",
+   "Planned for Advantage+ creative and Ads Creative Studio"
+  ],
+  "source": "Meta / TechCrunch / VentureBeat"
+ },
+ "tldr": [
+  "Meta launched Muse Video 2 and Muse Image 2 on 16 December 2026.",
+  "Muse Video 2 makes clips of 4 to 30 seconds at 720p with audio synced to the action.",
+  "It can also extend and edit existing videos, and accept reference images, videos and audio.",
+  "On Meta's API, video costs $0.08 per second (about $2.40 for a 30-second clip) and images cost $0.01 each.",
+  "Meta says the models will power image generation in Advantage+ creative and video generation in Ads Creative Studio. The timing for advertisers is not yet clear."
+ ],
+ "sections": [
+  {
+   "heading": "What happened",
+   "paragraphs": [
+    "Meta launched two new generation models on 16 December: Muse Video 2 and Muse Image 2. They are rolling out in the Muse app and across Meta's apps, and developers can use them through the Meta Model API.",
+    "For marketers the bigger news is where they are going next. Meta says Muse Image 2 will power image generation in Advantage+ creative, and Muse Video 2 will power video generation in Ads Creative Studio, the tools advertisers already use to build Facebook and Instagram ads."
+   ]
+  },
+  {
+   "heading": "The key details",
+   "list": [
+    "<strong>Length and quality:</strong> video clips of 4 to 30 seconds at 720p, with audio synced to the action.",
+    "<strong>Editing:</strong> Muse Video 2 can extend a clip and edit an existing video, not just make new ones.",
+    "<strong>References:</strong> reports say it accepts up to 20 reference images, 5 reference videos and 5 audio clips.",
+    "<strong>Price:</strong> $0.08 per second of video on the Meta Model API (about $2.40 for 30 seconds) and $0.01 per image. Reports differ on whether input video is also billed when editing.",
+    "<strong>Ads:</strong> planned for Advantage+ creative (images) and Ads Creative Studio (video). Meta has not given a date for advertisers."
+   ]
+  },
+  {
+   "heading": "The background",
+   "paragraphs": [
+    "This follows Meta's earlier push into AI ad tools: in October it said about 10 million advertisers were using its generative AI creative tools. Muse Video 2 lands in a busy month, after Kling 4.5, HappyWan and PixVerse V7 all launched longer AI video.",
+    "Some reports say Muse Video 2 ranks at or near the top of AI video leaderboards. We have not confirmed which ranking applies, so we are not repeating a specific claim."
+   ]
+  },
+  {
+   "heading": "What it means for brands",
+   "label": "Papad Pixels view",
+   "paragraphs": [
+    "When AI video sits inside the tool you already buy ads in, every advertiser gets it, and feeds will fill with similar-looking clips. The 720p limit also shows these are built for quick social variations, not hero films.",
+    "That makes a clear idea and a strong look matter more, not less. As an AI video production studio, we use tools like this for fast variations, and keep the main <a href=\"/ai-video-ads\">AI video ads</a> crafted. See also our earlier stories on <a href=\"/ai-news/meta-muse-wonder-what-it-means-for-brands\">Meta Muse</a> and <a href=\"/ai-news/pixverse-v7-60-second-ai-video-native-audio\">PixVerse V7</a>."
+   ]
+  }
+ ],
+ "faq": [
+  {"q": "When did Meta launch Muse Video 2?", "a": "Meta launched Muse Video 2 and Muse Image 2 on 16 December 2026."},
+  {"q": "How long can a Muse Video 2 clip be?", "a": "From 4 to 30 seconds, at 720p, with synced audio."},
+  {"q": "How much does Muse Video 2 cost?", "a": "$0.08 per second of video on the Meta Model API, about $2.40 for a 30-second clip. Muse Image 2 costs $0.01 per image."},
+  {"q": "Can advertisers use Muse Video 2 in Meta ads?", "a": "Meta says it will power video generation in Ads Creative Studio, and Muse Image 2 will power images in Advantage+ creative. Meta has not given a date for advertisers."}
+ ],
+ "sources": [
+  {"name": "Meta: Tell your story with new Muse image and video features", "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"},
+  {"name": "TechCrunch: Meta's Muse can now make images and videos", "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"},
+  {"name": "VentureBeat: Meta's Muse Video 2 offers 30-second clips for $2.40", "url": "https://venturebeat.com/technology/metas-muse-video-2-overtakes-google-as-the-highest-scoring-ai-video-model-globally-offering-30-second-clips-for-2-40"},
+  {"name": "MLQ: Meta's Muse Video 2 makes 30-second clips with synced audio", "url": "https://mlq.ai/news/metas-muse-video-2-makes-30-second-clips-with-synced-audio/"}
+ ],
+ "tags": ["Muse Video 2", "Meta", "AI video", "Meta ads", "AI advertising"]
+}
