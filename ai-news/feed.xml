@@ -7,6 +7,14 @@
   <description>AI image and video generation news, explained for brands.</description>
   <language>en</language>
   <item>
+    <title>Meta Muse Video 2: 30-second AI video with sound, headed for Meta&#x27;s ad tools</title>
+    <link>https://papadpixels.com/ai-news/meta-muse-video-2-30-second-ai-video-ads</link>
+    <guid isPermaLink="true">https://papadpixels.com/ai-news/meta-muse-video-2-30-second-ai-video-ads</guid>
+    <pubDate>Thu, 17 Dec 2026 05:00:00 +0000</pubDate>
+    <description>Meta launched Muse Video 2 and Muse Image 2 on 16 December: 4 to 30 second 720p clips with synced audio at $0.08 per second, planned for Meta&#x27;s ad tools.</description>
+    <enclosure url="https://papadpixels.com/assets/ai-news/meta-muse-video-2-30-second-ai-video-ads.jpg" type="image/jpeg" length="101266"/>
+  </item>
+  <item>
     <title>PixVerse V7: 60-second AI video with sound, up to 40 shots and 2K output</title>
     <link>https://papadpixels.com/ai-news/pixverse-v7-60-second-ai-video-native-audio</link>
     <guid isPermaLink="true">https://papadpixels.com/ai-news/pixverse-v7-60-second-ai-video-native-audio</guid>
@@ -237,14 +245,6 @@
     <pubDate>Thu, 08 Oct 2026 05:00:00 +0000</pubDate>
     <description>Vidu Q4 Preview is out: 15 image references, 3 voice references, up to 16-second clips in 4K. Features, pricing and what it means for AI ads.</description>
     <enclosure url="https://papadpixels.com/assets/ai-news/vidu-q4-preview-ai-video-model.jpg" type="image/jpeg" length="75777"/>
-  </item>
-  <item>
-    <title>NVIDIA backs Reactor, the startup making AI video run in real time</title>
-    <link>https://papadpixels.com/ai-news/reactor-nvidia-real-time-ai-video</link>
-    <guid isPermaLink="true">https://papadpixels.com/ai-news/reactor-nvidia-real-time-ai-video</guid>
-    <pubDate>Wed, 07 Oct 2026 05:00:00 +0000</pubDate>
-    <description>NVIDIA and Sapphire Ventures join Reactor&#x27;s Series A, taking the real-time AI video startup to $74M. What Reactor does and what it means for brands.</description>
-    <enclosure url="https://papadpixels.com/assets/ai-news/reactor-nvidia-real-time-ai-video.jpg" type="image/jpeg" length="81441"/>
   </item>
 </channel>
 </rss>
