@@ -7,6 +7,14 @@
   <description>AI image and video generation news, explained for brands.</description>
   <language>en</language>
   <item>
+    <title>Seedance 2.6: ByteDance adds 4K, better video editing and a faster Flash model</title>
+    <link>https://papadpixels.com/ai-news/seedance-2-6-bytedance-4k-video-editing</link>
+    <guid isPermaLink="true">https://papadpixels.com/ai-news/seedance-2-6-bytedance-4k-video-editing</guid>
+    <pubDate>Fri, 18 Dec 2026 05:00:00 +0000</pubDate>
+    <description>ByteDance unveiled Seedance 2.6 and Seedance 2.6 Flash on 16 December: native 4K output, stronger editing and extension of existing clips, and a faster, cheaper Flash model.</description>
+    <enclosure url="https://papadpixels.com/assets/ai-news/seedance-2-6-bytedance-4k-video-editing.jpg" type="image/jpeg" length="88281"/>
+  </item>
+  <item>
     <title>Meta Muse Video 2: 30-second AI video with sound, headed for Meta&#x27;s ad tools</title>
     <link>https://papadpixels.com/ai-news/meta-muse-video-2-30-second-ai-video-ads</link>
     <guid isPermaLink="true">https://papadpixels.com/ai-news/meta-muse-video-2-30-second-ai-video-ads</guid>
@@ -237,14 +245,6 @@
     <pubDate>Sat, 10 Oct 2026 05:00:00 +0000</pubDate>
     <description>Google&#x27;s SynthID Detector is now free for everyone and reads watermarks from Google, OpenAI, NVIDIA and Kakao. What it checks, limits and why brands care.</description>
     <enclosure url="https://papadpixels.com/assets/ai-news/google-synthid-detector-public-ai-video-check.jpg" type="image/jpeg" length="88088"/>
-  </item>
-  <item>
-    <title>Vidu Q4 Preview: ShengShu&#x27;s new AI video model focuses on acting, voice and 4K</title>
-    <link>https://papadpixels.com/ai-news/vidu-q4-preview-ai-video-model</link>
-    <guid isPermaLink="true">https://papadpixels.com/ai-news/vidu-q4-preview-ai-video-model</guid>
-    <pubDate>Thu, 08 Oct 2026 05:00:00 +0000</pubDate>
-    <description>Vidu Q4 Preview is out: 15 image references, 3 voice references, up to 16-second clips in 4K. Features, pricing and what it means for AI ads.</description>
-    <enclosure url="https://papadpixels.com/assets/ai-news/vidu-q4-preview-ai-video-model.jpg" type="image/jpeg" length="75777"/>
   </item>
 </channel>
 </rss>

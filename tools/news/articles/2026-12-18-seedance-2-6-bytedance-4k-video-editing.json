@@ -1,0 +1,73 @@
+{
+ "date": "2026-12-18",
+ "slug": "seedance-2-6-bytedance-4k-video-editing",
+ "title": "Seedance 2.6: ByteDance adds 4K, better video editing and a faster Flash model",
+ "headline_html": "ByteDance's Seedance 2.6 brings <span class=\"accent\">4K</span> AI video and better editing",
+ "seo_title": "Seedance 2.6: 4K AI Video and Better Editing",
+ "description": "ByteDance unveiled Seedance 2.6 and Seedance 2.6 Flash on 16 December: native 4K output, stronger editing and extension of existing clips, and a faster, cheaper Flash model.",
+ "dek": "ByteDance's Volcano Engine unveiled Seedance 2.6 on 16 December. The flagship adds native 4K output and stronger editing and extension of existing videos, and a new Flash model is built for faster, cheaper drafts. Full API and app access is still rolling out.",
+ "card": {
+  "headline": "Seedance 2.6 brings *4K* AI video and better editing",
+  "points": [
+   "Flagship model adds native 4K output",
+   "Stronger editing and extension of existing clips",
+   "New Flash model for faster, cheaper drafts"
+  ],
+  "source": "TechNode / Pandaily"
+ },
+ "tldr": [
+  "ByteDance unveiled Seedance 2.6 at its Volcano Engine FORCE conference on 16 December 2026.",
+  "The flagship model adds native 4K output.",
+  "Editing and extension improved: you can change one moment of a clip and extend a scene over several rounds.",
+  "A new Seedance 2.6 Flash model is built for faster, cheaper iterations.",
+  "API and app access is still rolling out, and ByteDance says Seedance 3.0 is planned for 2027."
+ ],
+ "sections": [
+  {
+   "heading": "What happened",
+   "paragraphs": [
+    "ByteDance's cloud business, Volcano Engine, unveiled Seedance 2.6 and Seedance 2.6 Flash at its FORCE conference on 16 December. Seedance is ByteDance's AI video model, also offered through many AI video tools.",
+    "The update focuses less on clip length and more on control: higher resolution, and better ways to edit and extend videos you have already made."
+   ]
+  },
+  {
+   "heading": "The key details",
+   "list": [
+    "<strong>4K:</strong> the flagship model supports native 4K output.",
+    "<strong>Editing:</strong> stronger editing of existing clips, including changing a single moment in a video.",
+    "<strong>Extension:</strong> extend a clip over several rounds, each continuing from the footage before it, to build longer scenes.",
+    "<strong>Flash:</strong> a lighter model aimed at faster, cheaper drafts.",
+    "<strong>Price:</strong> list rates reported for BytePlus put the flagship at about $0.24 per second at 720p and about $0.97 at 4K, and Flash at about $0.16 per second at 720p. Treat these as early figures.",
+    "<strong>Access:</strong> ByteDance said the models roll out this week, with API access to follow. CapCut support is listed as coming soon."
+   ]
+  },
+  {
+   "heading": "The background",
+   "paragraphs": [
+    "Reports differ on the maximum clip length, from 30 to 45 seconds, and ByteDance had not confirmed it in the coverage we checked, so we are not stating a number. ByteDance also said Seedance 3.0 is planned for 2027.",
+    "Seedance 2.6 arrives in a crowded month, after Kling 4.5, HappyWan, PixVerse V7 and Meta's Muse Video 2."
+   ]
+  },
+  {
+   "heading": "What it means for brands",
+   "label": "Papad Pixels view",
+   "paragraphs": [
+    "Native 4K matters for anything that goes beyond a phone screen: TV spots, cinema, out-of-home screens. Better editing matters even more, because the hard part of AI production is fixing one shot without starting again.",
+    "As an AI video production studio, we already use Seedance in our <a href=\"/ai-video-ads\">AI video ads</a> and will test 2.6 as soon as access opens. See also our stories on <a href=\"/ai-news/pixverse-v7-60-second-ai-video-native-audio\">PixVerse V7</a> and <a href=\"/ai-news/meta-muse-video-2-30-second-ai-video-ads\">Meta Muse Video 2</a>."
+   ]
+  }
+ ],
+ "faq": [
+  {"q": "When was Seedance 2.6 announced?", "a": "ByteDance unveiled Seedance 2.6 and Seedance 2.6 Flash at the Volcano Engine FORCE conference on 16 December 2026."},
+  {"q": "Does Seedance 2.6 support 4K?", "a": "Yes, the flagship Seedance 2.6 model supports native 4K output."},
+  {"q": "What is Seedance 2.6 Flash?", "a": "A lighter version of Seedance 2.6 built for faster, cheaper iterations."},
+  {"q": "Can I use Seedance 2.6 now?", "a": "ByteDance said the models roll out this week, with API access to follow. CapCut support is listed as coming soon."}
+ ],
+ "sources": [
+  {"name": "TechNode: ByteDance launches Seedance 2.6", "url": "https://technode.com/2026/12/16/bytedance-launches-seedance-2-6-with-improved-video-editing-and-extension/"},
+  {"name": "Pandaily: Volcano Engine launches Seedance 2.6", "url": "https://pandaily.com/bytedance-volcano-engine-seedance-2-6-video-model-editing-extension"},
+  {"name": "Lapaas Voice: ByteDance launches Seedance 2.6 with native 4K", "url": "https://lapaasvoice.com/bytedance-launches-seedance-2-6-with-native-4k-video"},
+  {"name": "i10x: Seedance 2.6 price per second", "url": "https://i10x.ai/news/seedance-2-6-price-per-second-flash-1080p-vs-seedance-2-5-kling"}
+ ],
+ "tags": ["Seedance 2.6", "ByteDance", "AI video", "4K AI video"]
+}
