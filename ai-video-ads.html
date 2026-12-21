@@ -136,7 +136,7 @@
 <link rel="preconnect" href="https://i.vimeocdn.com">
 
 <link rel="preload" href="assets/fonts/space-mono-400-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/style.css?v=32">
+<link rel="stylesheet" href="css/style.css?v=33">
 </head>
 <body>
 
@@ -216,7 +216,12 @@
       <p class="section-tag reveal">WORK</p>
       <h2 class="section-title reveal">AI commercials <span class="accent">by industry</span></h2>
       <p class="service-section-desc reveal">AI product videos and commercials for perfume, beauty, fashion and food brands. Every spot below was generated with AI and finished in the edit. Click any video to watch it.</p>
-      <div class="industry-group">
+      <div class="industry-tabs reveal" role="group" aria-label="Filter commercials by industry">
+        <button type="button" class="filter-btn active" data-ind="all" aria-pressed="true">All</button>
+        <button type="button" class="filter-btn" data-ind="fashion-beauty" aria-pressed="false">Fashion &amp; Beauty</button>
+        <button type="button" class="filter-btn" data-ind="food-beverage" aria-pressed="false">Food &amp; Beverage</button>
+      </div>
+      <div class="industry-group" data-ind="fashion-beauty">
         <h3 class="reveal">AI perfume, fragrance &amp; beauty commercials</h3>
         <p class="reveal">Luxury fragrance films and beauty spots. Glass, liquid, skin and light are where AI video shines, and where consistent product references matter most.</p>
         <div class="portfolio-grid is-landscape">
@@ -225,7 +230,7 @@
         <article class="work-card" data-cat="ai" data-id="Gm2HEd6EK6c"><button type="button" class="work-thumb" style="--ca:#24334c;--cb:#e0af3b;aspect-ratio:1.7778" aria-label="Play video: Cinematic AI Beauty Lipstick Commercial"><img src="/assets/work/Gm2HEd6EK6c-640.webp?v=2" srcset="/assets/work/Gm2HEd6EK6c-640.webp?v=2 640w, /assets/work/Gm2HEd6EK6c-1280.webp?v=2 1280w" sizes="(max-width: 600px) 92vw, 560px" width="1280" height="720" alt="" decoding="async" loading="lazy"><span class="work-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg></span></button><p class="work-cat">AI VIDEO ADS &amp; TV COMMERCIALS</p><h3 class="work-title">Cinematic AI Beauty Lipstick Commercial</h3></article>
       </div>
       </div>
-      <div class="industry-group">
+      <div class="industry-group" data-ind="fashion-beauty">
         <h3 class="reveal">AI fashion &amp; accessories ads</h3>
         <p class="reveal">Denim and watches, generated around consistent wardrobe and product references. For short-form fashion content, see the <a href="/ai-social-media-videos#work">fashion runway series</a>.</p>
         <div class="portfolio-grid is-landscape">
@@ -233,7 +238,7 @@
         <article class="work-card" data-cat="ai" data-id="aZxwMphu6bw"><button type="button" class="work-thumb" style="--ca:#24334c;--cb:#e0af3b;aspect-ratio:1.7778" aria-label="Play video: Dejavu Watches: The Emblem of Power"><img src="/assets/work/aZxwMphu6bw-640.webp?v=2" srcset="/assets/work/aZxwMphu6bw-640.webp?v=2 640w, /assets/work/aZxwMphu6bw-1280.webp?v=2 1280w" sizes="(max-width: 600px) 92vw, 560px" width="1280" height="720" alt="" decoding="async" loading="lazy"><span class="work-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg></span></button><p class="work-cat">AI VIDEO ADS &amp; TV COMMERCIALS</p><h3 class="work-title">Dejavu Watches: The Emblem of Power</h3></article>
       </div>
       </div>
-      <div class="industry-group">
+      <div class="industry-group" data-ind="food-beverage">
         <h3 class="reveal">AI food &amp; beverage commercials</h3>
         <p class="reveal">Ice cream, noodles and cheese: appetite-appeal close-ups, macro detail and playful characters, without a food stylist or a studio day.</p>
         <div class="portfolio-grid is-landscape">
@@ -422,6 +427,13 @@
 </footer>
 
 <script src="js/script.js?v=13"></script>
+<script>
+document.querySelectorAll('.industry-tabs [data-ind]').forEach(function(b){b.addEventListener('click',function(){
+  var f=b.dataset.ind;
+  document.querySelectorAll('.industry-tabs [data-ind]').forEach(function(x){var on=x===b;x.classList.toggle('active',on);x.setAttribute('aria-pressed',on);});
+  document.querySelectorAll('.industry-group[data-ind]').forEach(function(g){g.hidden=!(f==='all'||g.dataset.ind===f);});
+});});
+</script>
 <script type="module" src="js/portfolio.js?v=18"></script>
 </body>
 </html>
