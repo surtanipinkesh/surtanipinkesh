@@ -1164,3 +1164,7 @@ a.addon-chip small{ color:var(--gold); }
   .service-tile{ aspect-ratio:16/9; }
 }
 @media (prefers-reduced-motion:reduce){ .service-tile-img{ animation:none; } }
+
+.industry-tabs{ display:flex; flex-wrap:wrap; gap:10px; margin:8px 0 28px; }
+.industry-group[hidden]{ display:none; }
+@media (max-width:600px){ .industry-tabs{ gap:6px; } .industry-tabs .filter-btn{ padding:8px 8px; font-size:10.5px; letter-spacing:.04em; white-space:nowrap; } }
