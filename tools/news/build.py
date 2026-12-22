@@ -6,7 +6,7 @@ story into ai-news/<slug>.html (served at /ai-news/<slug>), rebuilds the
 ai-news/index.html listing and its RSS feed, fills the "Latest AI news"
 strip on the homepage, adds the pages to sitemap.xml and keeps the old
 /news/ addresses forwarding to the new ones. Header and footer are copied
-from learn.html so the menu always matches the rest of the site.
+from store.html so the menu always matches the rest of the site.
 
     python3 tools/news/build.py            build everything
     python3 tools/news/build.py --cards    also (re)render the image cards
@@ -40,12 +40,12 @@ def long_date(d):
 
 
 def absolute(fragment):
-    """learn.html uses paths relative to the site root; news pages live one folder down."""
+    """store.html uses paths relative to the site root; news pages live one folder down."""
     return re.sub(r'(src|srcset|href)="(assets|css|js)/', r'\1="/\2/', fragment)
 
 
 def site_parts():
-    learn = (ROOT / 'learn.html').read_text()
+    learn = (ROOT / 'store.html').read_text()
     header = learn[learn.index('<!-- ============ NAV ============ -->'):learn.index('</header>') + len('</header>')]
     footer = learn[learn.index('<!-- ============ FOOTER ============ -->'):learn.index('</footer>') + len('</footer>')]
     header = header.replace(' active" aria-current="page"', '"')
