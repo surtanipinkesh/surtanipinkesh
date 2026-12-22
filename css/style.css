@@ -1184,3 +1184,5 @@ a.addon-chip small{ color:var(--gold); }
 .store-card h3{ font-size:24px; }
 .store-card .price-who{ font-size:15.5px; }
 .store-empty{ text-align:center; }
+.store-tabs{ margin-bottom:48px; }
+@media (max-width:400px){ .store-tabs{ gap:8px; } .store-tabs .filter-btn{ font-size:13px; padding:10px 11px; letter-spacing:.04em; } }
