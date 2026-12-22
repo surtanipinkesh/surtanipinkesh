@@ -41,7 +41,7 @@
 <link rel="preload" href="assets/fonts/space-grotesk-var-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/orbitron-var-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/space-mono-400-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/style.css?v=34">
+<link rel="stylesheet" href="css/style.css?v=35">
 </head>
 <body>
 
@@ -115,15 +115,24 @@
 
   <section class="section">
     <div class="wrap">
-      <!-- To add a product: copy one <article class="price-card"> block below,
-           change the name, the text, the price and the Gumroad link. -->
+      <div class="industry-tabs store-tabs" role="group" aria-label="Filter products">
+        <button type="button" class="filter-btn active" data-tab="ebook" aria-pressed="true">Ebook</button>
+        <button type="button" class="filter-btn" data-tab="skills" aria-pressed="false">Claude Skills</button>
+      </div>
+
+      <!-- To add a product: copy one <article class="price-card store-card"> block,
+           set data-tab="ebook" or data-tab="skills", then change the picture,
+           name, text and Gumroad link. -->
       <div class="pricing-grid store-grid">
 
-        <article class="price-card">
+        <article class="price-card store-card" data-tab="ebook">
+          <img class="store-thumb" src="assets/course-cover.webp" alt="Make Your First AI TV Commercial ebook: the cover and two inside pages" width="1280" height="720" loading="lazy">
           <h3>Make Your First AI TV Commercial</h3>
           <p class="price-who">Ebook. 6 lessons, a real shot-by-shot case study, 20 ad prompts and a pre-launch checklist.</p>
-          <a href="https://papadpixels.gumroad.com/l/ai-tv-commercial" class="btn btn-primary price-cta" target="_blank" rel="noopener"><span>Buy on Gumroad</span></a>
+          <a href="https://papadpixels.gumroad.com/l/ai-tv-commercial" class="btn btn-primary price-cta" target="_blank" rel="noopener"><span>Buy</span></a>
         </article>
+
+        <p class="store-empty" data-tab="skills" hidden>New skills coming soon.</p>
 
       </div>
     </div>
@@ -193,5 +202,14 @@
 </footer>
 
 <script src="js/script.js?v=13"></script>
+<script>
+document.querySelectorAll('.store-tabs [data-tab]').forEach(function(b){b.addEventListener('click',function(){
+  var f=b.dataset.tab;
+  document.querySelectorAll('.store-tabs [data-tab]').forEach(function(x){var on=x===b;x.classList.toggle('active',on);x.setAttribute('aria-pressed',on);});
+  var cards=document.querySelectorAll('.store-card');var n=0;
+  cards.forEach(function(c){var on=c.dataset.tab===f;c.hidden=!on;if(on)n++;});
+  document.querySelector('.store-empty').hidden=!(f==='skills'&&n===0);
+});});
+</script>
 </body>
 </html>
