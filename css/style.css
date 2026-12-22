@@ -1173,6 +1173,6 @@ a.addon-chip small{ color:var(--gold); }
 .store-card{ padding:0 0 24px; overflow:hidden; gap:14px; }
 .store-card > :not(.store-thumb){ margin-left:24px; margin-right:24px; }
 .store-card .price-cta{ width:auto; }
-.store-thumb{ display:block; width:100%; height:auto; aspect-ratio:16/9; object-fit:cover; border-bottom:1px solid var(--panel-border); }
+.store-thumb{ display:block; width:100%; height:auto; aspect-ratio:1/1; object-fit:cover; border-bottom:1px solid var(--panel-border); }
 .store-card[hidden]{ display:none; }
 .store-empty{ grid-column:1 / -1; color:var(--text-dim); margin:0; }
