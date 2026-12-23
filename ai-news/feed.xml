@@ -7,6 +7,14 @@
   <description>AI image and video generation news, explained for brands.</description>
   <language>en</language>
   <item>
+    <title>Pennsylvania&#x27;s AI ad disclosure law is now in force: what brands need to know</title>
+    <link>https://papadpixels.com/ai-news/pennsylvania-ai-ad-disclosure-law</link>
+    <guid isPermaLink="true">https://papadpixels.com/ai-news/pennsylvania-ai-ad-disclosure-law</guid>
+    <pubDate>Wed, 23 Dec 2026 05:00:00 +0000</pubDate>
+    <description>Pennsylvania&#x27;s Artificial Intelligence Deceptive Advertising Act took effect on 21 December 2026. Ads with AI-made images, video or audio that could mislead must say so.</description>
+    <enclosure url="https://papadpixels.com/assets/ai-news/pennsylvania-ai-ad-disclosure-law.jpg" type="image/jpeg" length="95856"/>
+  </item>
+  <item>
     <title>Seedance 2.6: ByteDance adds 4K, better video editing and a faster Flash model</title>
     <link>https://papadpixels.com/ai-news/seedance-2-6-bytedance-4k-video-editing</link>
     <guid isPermaLink="true">https://papadpixels.com/ai-news/seedance-2-6-bytedance-4k-video-editing</guid>
@@ -237,14 +245,6 @@
     <pubDate>Sun, 11 Oct 2026 05:00:00 +0000</pubDate>
     <description>Meta made its image-to-video ad tool available to all advertisers and widened Ads Creative Studio. What changed and what it means for brand video.</description>
     <enclosure url="https://papadpixels.com/assets/ai-news/meta-ai-video-ads-advertising-week.jpg" type="image/jpeg" length="87211"/>
-  </item>
-  <item>
-    <title>Google opens SynthID Detector to everyone: check if an image, video or audio clip was made with AI</title>
-    <link>https://papadpixels.com/ai-news/google-synthid-detector-public-ai-video-check</link>
-    <guid isPermaLink="true">https://papadpixels.com/ai-news/google-synthid-detector-public-ai-video-check</guid>
-    <pubDate>Sat, 10 Oct 2026 05:00:00 +0000</pubDate>
-    <description>Google&#x27;s SynthID Detector is now free for everyone and reads watermarks from Google, OpenAI, NVIDIA and Kakao. What it checks, limits and why brands care.</description>
-    <enclosure url="https://papadpixels.com/assets/ai-news/google-synthid-detector-public-ai-video-check.jpg" type="image/jpeg" length="88088"/>
   </item>
 </channel>
 </rss>
