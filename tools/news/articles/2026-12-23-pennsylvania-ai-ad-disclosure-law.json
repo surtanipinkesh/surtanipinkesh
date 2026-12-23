@@ -1,0 +1,73 @@
+{
+ "date": "2026-12-23",
+ "slug": "pennsylvania-ai-ad-disclosure-law",
+ "title": "Pennsylvania's AI ad disclosure law is now in force: what brands need to know",
+ "headline_html": "Pennsylvania now requires <span class=\"accent\">AI labels</span> on misleading ads",
+ "seo_title": "Pennsylvania AI Ad Disclosure Law: What Brands Need to Know",
+ "description": "Pennsylvania's Artificial Intelligence Deceptive Advertising Act took effect on 21 December 2026. Ads with AI-made images, video or audio that could mislead must say so.",
+ "dek": "Pennsylvania's Artificial Intelligence Deceptive Advertising Act (SB 806) took effect on 21 December 2026. Ads that use AI-generated or heavily AI-edited images, video or audio in a way that could give a false impression of the product must now carry a disclosure, and brands can be liable even if they didn't know AI was used.",
+ "card": {
+  "headline": "Pennsylvania now requires *AI labels* on misleading ads",
+  "points": [
+   "In force since 21 December 2026",
+   "Covers AI images, video and audio, not text-only ads",
+   "Brands can be liable even without knowing AI was used"
+  ],
+  "source": "Davis+Gilbert / Reed Smith / Mayer Brown"
+ },
+ "tldr": [
+  "Pennsylvania's Artificial Intelligence Deceptive Advertising Act (SB 806) took effect on 21 December 2026, after being signed on 22 October.",
+  "Ads must disclose AI-generated or significantly AI-modified content when it creates a false impression about the product or service being advertised.",
+  "It covers images, video and audio. Content that is only text is excluded.",
+  "The duty falls on whoever creates or distributes the ad, or has it made. An earlier requirement that the advertiser knowingly used AI was dropped.",
+  "The state Attorney General or district attorneys enforce it. Pennsylvania joins California and New York with similar rules."
+ ],
+ "sections": [
+  {
+   "heading": "What happened",
+   "paragraphs": [
+    "Pennsylvania's Artificial Intelligence Deceptive Advertising Act took effect on 21 December 2026. It was signed into law on 22 October as Senate Bill 806.",
+    "The law targets ads where AI-made or AI-edited content could mislead people about what they are buying. In those cases, the ad must say that it contains content generated or modified using artificial intelligence."
+   ]
+  },
+  {
+   "heading": "The key details",
+   "list": [
+    "<strong>When a label is needed:</strong> when AI-generated or significantly AI-modified content creates a false consumer perception about the goods or services advertised. The law does not define \"false consumer perception\".",
+    "<strong>What it covers:</strong> images, video and audio. Ads made only of text are excluded.",
+    "<strong>Wording:</strong> the ad must say it contains content generated or modified with AI. No exact wording is required.",
+    "<strong>Who is responsible:</strong> advertisers who create or distribute the ad, or cause it to be made. Earlier drafts only covered knowing or reckless use; that limit was removed, so a brand can be liable even if a supplier used AI without telling it.",
+    "<strong>Enforcement:</strong> the Pennsylvania Attorney General or the local district attorney. Adding a label does not protect an ad from other false advertising claims."
+   ]
+  },
+  {
+   "heading": "The background",
+   "paragraphs": [
+    "Law firms note that Pennsylvania joins California and New York, which already have rules on synthetic content in ads, and the EU's AI Act brings its own labelling rules. Platforms are moving the same way, with labels and content credentials on AI images and video.",
+    "The law is aimed at misleading use, not all AI use. An AI-made background or a stylised animated ad that nobody would mistake for a real product demo is a different case from AI footage that makes a product look better than it is."
+   ]
+  },
+  {
+   "heading": "What it means for brands",
+   "label": "Papad Pixels view",
+   "paragraphs": [
+    "The practical risk is product shots. If AI shows a product doing, looking or tasting like something it doesn't in real life, and the ad reaches Pennsylvania, it needs a label, and the brand carries the risk even if an agency or freelancer made it.",
+    "As an AI video production studio, we think the fix is simple: know how every frame was made, keep the product true to life, and decide your AI disclosure before an ad goes live. See our <a href=\"/ai-video-ads\">AI video ads</a>, and our earlier stories on <a href=\"/ai-news/instagram-unlabeled-ai-content-reach\">Instagram and unlabelled AI content</a> and <a href=\"/ai-news/dior-holiday-ad-ai-controversy\">the Dior holiday ad row</a>."
+   ]
+  }
+ ],
+ "faq": [
+  {"q": "When did Pennsylvania's AI ad disclosure law take effect?", "a": "On 21 December 2026. It was signed on 22 October 2026 as Senate Bill 806, the Artificial Intelligence Deceptive Advertising Act."},
+  {"q": "Does every ad made with AI need a label in Pennsylvania?", "a": "No. A disclosure is needed when AI-generated or significantly AI-modified content creates a false impression about the product or service advertised. Text-only content is excluded."},
+  {"q": "Who is responsible for the disclosure?", "a": "The advertiser who creates or distributes the ad, or has it made. The law no longer requires that the advertiser knew AI was used."},
+  {"q": "Who enforces the law?", "a": "The Pennsylvania Attorney General or the relevant district attorney."}
+ ],
+ "sources": [
+  {"name": "Davis+Gilbert: Pennsylvania's AI Advertising Disclosure Law Takes Effect December 21, 2026", "url": "https://www.dglaw.com/pennsylvanias-ai-advertising-disclosure-law-takes-effect-december-21-2026/"},
+  {"name": "Reed Smith: Pennsylvania's AI ad disclosure law takes effect December 21", "url": "https://www.reedsmith.com/our-insights/blogs/viewpoints/102o9i7/fake-content-false-impression-pennsylvanias-ai-ad-disclosure-law-takes-effect/"},
+  {"name": "Mayer Brown: Pennsylvania Joins California and New York", "url": "https://www.mayerbrown.com/en/insights/publications/2026/11/pennsylvania-joins-california-and-new-york-by-passing-a-synthetic-content-disclosure-law"},
+  {"name": "Morgan Lewis: Pennsylvania Enacts New AI Advertising Disclosure Law", "url": "https://www.morganlewis.com/pubs/2026/11/seeing-isnt-believing-pennsylvania-enacts-new-ai-advertising-disclosure-law"},
+  {"name": "Tech Times: Pennsylvania AI Ad Law Takes Effect", "url": "https://www.techtimes.com/articles/332860/20261222/pennsylvania-ai-ad-law-takes-effect-brands-can-liable-unknown-ai-use.htm"}
+ ],
+ "tags": ["AI advertising", "AI disclosure", "Advertising law", "AI labels", "Pennsylvania"]
+}
