@@ -1186,3 +1186,22 @@ a.addon-chip small{ color:var(--gold); }
 .store-empty{ text-align:center; }
 .store-tabs{ margin-bottom:48px; }
 @media (max-width:400px){ .store-tabs{ gap:8px; } .store-tabs .filter-btn{ font-size:13px; padding:10px 11px; letter-spacing:.04em; } }
+/* Store: compact grid for many products */
+.store-grid{ gap:24px; max-width:1100px; margin-left:auto; margin-right:auto; }
+.store-grid .store-card{ flex:0 1 330px; max-width:330px; }
+.store-card h3{ font-size:20px; }
+.store-card .price-who{ font-size:14.5px; }
+@media (max-width:620px){
+  .store-grid{ gap:14px; }
+  .store-grid .store-card{ flex:0 1 calc(50% - 7px); max-width:calc(50% - 7px); padding-bottom:16px; gap:10px; }
+  .store-card > :not(.store-thumb){ margin-left:12px; margin-right:12px; }
+  .store-card h3{ font-size:16px; }
+  .store-card .price-who{ font-size:12.5px; line-height:1.4; }
+  .store-card .price-cta{ padding:10px 14px; font-size:13px; }
+}
+@media (min-width:1100px){
+  .store-grid{ max-width:1160px; }
+  .store-grid .store-card{ flex:0 1 262px; max-width:262px; }
+  .store-card h3{ font-size:18px; }
+  .store-card .price-who{ font-size:13.5px; }
+}
