@@ -1205,3 +1205,6 @@ a.addon-chip small{ color:var(--gold); }
   .store-card h3{ font-size:18px; }
   .store-card .price-who{ font-size:13.5px; }
 }
+.store-faq{ padding-top:0; }
+.store-faq .price-faq h2{ font-family:var(--font-display); font-size:19px; margin:0 0 26px; }
+.store-faq .price-faq-item h3{ font-size:14px; margin:0 0 8px; }
