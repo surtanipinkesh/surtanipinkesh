@@ -53,6 +53,19 @@ def site_parts():
     return absolute(header), absolute(footer)
 
 
+TITLE_MAX = 60
+
+
+def page_title(base):
+    """Add the brand only when the whole title still fits in Google's ~60 characters."""
+    full = f'{base} | Papad Pixels'
+    if len(full) <= TITLE_MAX:
+        return full
+    if len(base) > TITLE_MAX:
+        print(f'warning: title over {TITLE_MAX} characters, shorten seo_title: {base}')
+    return base
+
+
 def head(title, description, url, image, extra_ld):
     return f'''<!doctype html>
 <html lang="en">
@@ -180,7 +193,7 @@ def video_block(v):
 
 def article_page(a, others, header, footer):
     d = a['_date']
-    title = f"{a.get('seo_title') or a['title']} | Papad Pixels"
+    title = page_title(a.get('seo_title') or a['title'])
     description = a.get('description') or a['dek']
     image = SITE + a['image']
     article_ld = {
@@ -282,7 +295,7 @@ def article_page(a, others, header, footer):
 
 def index_page(stories, header, footer):
     url = f'{SITE}/{SECTION}/'
-    title = 'AI News Today: AI Image & Video Generation Updates for Brands | Papad Pixels'
+    title = page_title('AI News for Brands: AI Image & Video Updates')
     desc = 'The latest news on AI image and video generation and AI advertising, explained in plain words with what it means for brands. Updated by Papad Pixels.'
     image = SITE + (stories[0]['image'] if stories else '/assets/og-image.jpg')
     extra = ld({'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': 'AI News', 'url': url, 'description': desc}) \
