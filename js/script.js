@@ -31,13 +31,28 @@
       window.addEventListener(ev, loadReel, { once: true, passive: true }));
   }
 
+  /* ---------- brief hint follows the chosen service ---------- */
+  const BRIEF_HINTS = {
+    'Custom Brand Film': 'Your brand story, the mood you want, how long the film should be, and where it will run (website, launch, social, TV).',
+    'AI Video Ad / TV Commercial': 'The product, the message of the ad, the length (15, 30 or 60 seconds) and where it will run (TV, YouTube, Meta, TikTok).',
+    'AI Video Production': 'What you want to make, who it is for, where it will be shown, and any deadline. A rough idea is fine.',
+    'AI UGC Video': 'The product, the hook or problem it solves, the platform (TikTok, Reels, Meta ads) and how many videos you need.',
+    'Social Media Videos': 'Your brand, the platforms (Reels, Shorts, TikTok), how many videos per month, and any examples you like.',
+    'Free concept frame': "Your brand, the product, and a link to your website or Instagram. We'll send one free concept frame.",
+    'Something else': 'Tell us what you have in mind, where it will be used, and any deadline. A rough idea is fine.'
+  };
+  const briefType = document.getElementById('cfType');
+  const briefMsg = document.getElementById('cfMessage');
+  const setBriefHint = () => { if (briefType && briefMsg && BRIEF_HINTS[briefType.value]) briefMsg.placeholder = BRIEF_HINTS[briefType.value]; };
+  briefType?.addEventListener('change', setBriefHint);
+  setBriefHint();
+
   /* ---------- free concept frame buttons ---------- */
   // Pick the matching project type and give the message box a helpful hint.
   document.querySelectorAll('.js-concept').forEach(btn => btn.addEventListener('click', () => {
     const type = document.getElementById('cfType');
     const msg = document.getElementById('cfMessage');
-    if (type) type.value = 'Free concept frame';
-    if (msg && !msg.value) msg.placeholder = 'Your brand, the product, and a link to your website or Instagram. We\'ll send one free concept frame.';
+    if (type) { type.value = 'Free concept frame'; type.dispatchEvent(new Event('change')); }
   }));
 
   /* ---------- header scroll state ---------- */
