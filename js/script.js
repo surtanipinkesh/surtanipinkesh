@@ -223,6 +223,9 @@
         data.set('message', `WhatsApp: ${whatsapp}\n\n${data.get('message')}`);
       }
 
+      const brand = (data.get('brand') || '').trim();
+      if (brand) data.set('message', `Brand: ${brand}\n${data.get('message')}`);
+
       fetch(CONTACT_ENDPOINT, {
         method: 'POST',
         mode: 'no-cors',
