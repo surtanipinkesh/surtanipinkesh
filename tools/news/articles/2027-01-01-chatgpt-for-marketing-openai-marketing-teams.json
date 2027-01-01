@@ -1,0 +1,73 @@
+{
+ "date": "2027-01-01",
+ "slug": "chatgpt-for-marketing-openai-marketing-teams",
+ "title": "ChatGPT for Marketing: OpenAI's new workspace for marketing teams, explained",
+ "headline_html": "<span class=\"accent\">ChatGPT for Marketing</span> turns ChatGPT into a workspace for marketing teams",
+ "seo_title": "ChatGPT for Marketing: What It Is and Who Can Use It",
+ "description": "OpenAI launched ChatGPT for Marketing on 18 December: a team workspace with brand guidelines and plugins for Canva, Adobe, HubSpot and more. Here's what it does.",
+ "dek": "OpenAI launched ChatGPT for Marketing on 18 December 2026. Teams load their brand guidelines and past campaigns into a shared space, then plan campaigns, write briefs and draft ads inside ChatGPT, with plugins for tools like Canva, Figma, Adobe and HubSpot. It is on paid ChatGPT plans, not the free tier.",
+ "card": {
+  "headline": "*ChatGPT for Marketing*: a workspace for marketing teams",
+  "points": [
+   "Load brand guidelines and past campaigns into one Space",
+   "Plugins for Canva, Figma, Adobe, HubSpot and Semrush",
+   "On paid ChatGPT plans, not the free tier"
+  ],
+  "source": "OpenAI / Adweek / CMSWire"
+ },
+ "tldr": [
+  "OpenAI launched ChatGPT for Marketing on 18 December 2026.",
+  "Teams set up a marketing Space with brand guidelines, templates, research and earlier campaigns.",
+  "ChatGPT then helps research audiences, write campaign briefs and draft emails, ads and video ideas on-brand.",
+  "Plugins connect tools such as Canva, Figma, HubSpot, Semrush, Salesforce Marketing Cloud and Adobe.",
+  "It is rolling out on Plus, Pro, Business, Enterprise and Edu plans, but not Free or Go."
+ ],
+ "sections": [
+  {
+   "heading": "What happened",
+   "paragraphs": [
+    "OpenAI launched ChatGPT for Marketing on 18 December, a version of ChatGPT set up for marketing departments. It comes with an OpenAI-built Marketing plugin and a new marketing category in ChatGPT's plugin directory.",
+    "The idea is that a team gives ChatGPT its brand context once, in a shared marketing Space, and then uses it for everyday campaign work: research, briefs, copy and first drafts of creative."
+   ]
+  },
+  {
+   "heading": "The key details",
+   "list": [
+    "<strong>Marketing Space:</strong> teams add brand guidelines, templates, design systems, research and past campaigns so the output stays on-brand.",
+    "<strong>What it helps with:</strong> audience research, campaign planning and briefs, and drafts of emails, ads and video concepts.",
+    "<strong>Plugins:</strong> connections to tools including Canva, Figma, HubSpot, Semrush, Salesforce Marketing Cloud and Adobe.",
+    "<strong>Results data:</strong> plugins such as Adobe Customer Journey Analytics and Supermetrics can bring campaign performance back into ChatGPT.",
+    "<strong>Plans:</strong> Plus, Pro, Business, Enterprise and Edu, not Free or Go at launch. OpenAI says it does not train on Business or Enterprise data by default."
+   ]
+  },
+  {
+   "heading": "The background",
+   "paragraphs": [
+    "It follows ChatGPT for Sales, a similar product for sales teams, and comes as OpenAI grows its business revenue. On the ad side, OpenAI said this month that its ChatGPT ads business had reached a $3 billion annualised run rate.",
+    "The customer results in OpenAI's own materials are company testimonials, not independent tests, so it is too early to say how much time it really saves."
+   ]
+  },
+  {
+   "heading": "What it means for brands",
+   "label": "Papad Pixels view",
+   "paragraphs": [
+    "Briefs, copy and simple social assets are getting faster and cheaper to make in-house. That is good for marketing teams, and it means the easy parts of content production are no longer where the value sits.",
+    "What a tool like this does not replace is the finished film: the idea, the look, and the hand edit, grade and sound that make an ad feel premium. As an AI video production studio, we see it as a strong starting point: let ChatGPT write the brief, then turn it into a cinematic <a href=\"/ai-video-production\">AI film</a>. See also our story on <a href=\"/ai-news/chatgpt-ads-3-billion-run-rate\">ChatGPT ads reaching $3 billion</a>."
+   ]
+  }
+ ],
+ "faq": [
+  {"q": "What is ChatGPT for Marketing?", "a": "A version of ChatGPT for marketing teams, with a shared Space for brand guidelines and past work, plus plugins for marketing tools. OpenAI launched it on 18 December 2026."},
+  {"q": "Who can use ChatGPT for Marketing?", "a": "Users on ChatGPT Plus, Pro, Business, Enterprise and Edu plans. It is not available on the Free or Go plans at launch."},
+  {"q": "Which tools does ChatGPT for Marketing connect to?", "a": "Plugins include Canva, Figma, HubSpot, Semrush, Salesforce Marketing Cloud and Adobe, with Adobe Customer Journey Analytics and Supermetrics for performance data."},
+  {"q": "Does OpenAI train on my marketing data?", "a": "OpenAI says it does not train its models on ChatGPT Business or Enterprise data by default."}
+ ],
+ "sources": [
+  {"name": "OpenAI: ChatGPT for marketing teams", "url": "https://openai.com/business/solutions/marketing/"},
+  {"name": "Adweek: With ChatGPT for Marketing, OpenAI makes a direct play for the marketing department", "url": "https://www.adweek.com/media/with-chatgpt-for-marketing-openai-makes-a-direct-play-for-the-marketing-department/"},
+  {"name": "CMSWire: OpenAI launches ChatGPT for Marketing with plugins for HubSpot, Canva and more", "url": "https://www.cmswire.com/digital-marketing/openai-launches-chatgpt-for-marketing-with-plugin-for-hubspot-canva-and-more/"},
+  {"name": "MediaPost: OpenAI unveils ChatGPT for Marketing ahead of IPO", "url": "https://www.mediapost.com/publications/article/420215/openai-unveils-chatgpt-for-marketing-ahead-of-ip.html"},
+  {"name": "WERSM: OpenAI makes ChatGPT a workspace for marketing teams", "url": "https://wersm.com/openai-chatgpt-marketing-workspace-campaigns/"}
+ ],
+ "tags": ["ChatGPT for Marketing", "OpenAI", "ChatGPT", "AI marketing", "Marketing teams"]
+}
